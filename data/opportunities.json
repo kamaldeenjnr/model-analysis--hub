@@ -1,6 +1,45 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-27",
  "items": [
+  {
+   "title": "WAHO Master's and Doctoral Scholarships in Public Health",
+   "type": "scholarship",
+   "provider": "West African Health Organisation (WAHO) with Association Galien Africa",
+   "where": "Universities in ECOWAS countries",
+   "level": "Master's, PhD",
+   "fields": "Public health, community health",
+   "funding": "Training and research costs: tuition, registration, travel, accommodation and research (36 places: 24 Master's, 12 PhD)",
+   "eligibility": [
+    "National of one of the 12 ECOWAS Member States (Ghana included)",
+    "Master's: bachelor's degree in health, public health, community health or social sciences",
+    "Under 40",
+    "Research project written in two of English, French or Portuguese"
+   ],
+   "deadline": "2026-12-31",
+   "deadline_note": "Most listings give 31 December 2026 (extended); some show 30 November for the PhD call. Confirm on WAHO's official call before applying.",
+   "url": "https://www.wahooas.org/",
+   "fit": "Strong fit: a Ghanaian BPH graduate with public health data experience.",
+   "verified": false
+  },
+  {
+   "title": "Mercor expert roles (remote AI training and evaluation)",
+   "type": "job",
+   "provider": "Mercor",
+   "where": "Remote",
+   "level": "Graduates and professionals",
+   "fields": "Public health, medicine, statistics, data science, software engineering",
+   "funding": "Paid hourly; rate depends on field and credentials",
+   "eligibility": [
+    "Profile and CV on Mercor",
+    "Short AI-led video interview",
+    "Apply to individual roles; work volume varies by project"
+   ],
+   "deadline": null,
+   "deadline_note": "Rolling. Roles open and close often; check weekly. Never pay a fee to join.",
+   "url": "https://www.mercor.com/experts/",
+   "fit": "Uses health data and analysis skills for flexible remote income.",
+   "verified": true
+  },
   {
    "title": "Commonwealth Shared Scholarships",
    "type": "scholarship",
@@ -16,7 +55,7 @@
     "Apply to the university and through CSC Central"
    ],
    "deadline": "2026-12-08",
-   "deadline_note": "CSC applications open 10 November and close 8 December 2026, 16:00 GMT. Apply to the university too — each sets its own course deadline.",
+   "deadline_note": "CSC applications open 10 November and close 8 December 2026, 16:00 GMT. Apply to the university too, each sets its own course deadline.",
    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
    "fit": "For candidates who have not studied abroad before.",
    "verified": true
@@ -41,7 +80,7 @@
    "verified": true
   },
   {
-   "title": "Mastercard Foundation Scholars Program – Cambridge",
+   "title": "Mastercard Foundation Scholars Program: Cambridge",
    "type": "scholarship",
    "provider": "Mastercard Foundation / University of Cambridge",
    "where": "United Kingdom",
@@ -73,7 +112,7 @@
     "Upload the scholarship statement"
    ],
    "deadline": "2026-12-01",
-   "deadline_note": "Course deadlines run November–January. MSc Global Health Science & Epidemiology closes 12:00 UK time, 1 December 2026.",
+   "deadline_note": "Course deadlines run November-January. MSc Global Health Science & Epidemiology closes 12:00 UK time, 1 December 2026.",
    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
    "fit": "Oxford epidemiology and data science MScs, open to Ghanaians.",
    "verified": true
@@ -94,7 +133,7 @@
    "deadline": "2026-12-01",
    "deadline_note": "No separate form. Global Health Science & Epidemiology and Modelling for Global Health close 12:00 UK time, 1 December 2026.",
    "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
-   "fit": "No separate form — apply to the course and you are considered.",
+   "fit": "No separate form, apply to the course and you are considered.",
    "verified": true
   },
   {
@@ -149,7 +188,7 @@
     "Apply to each programme separately"
    ],
    "deadline": null,
-   "deadline_note": "Varies by programme; most close October–January",
+   "deadline_note": "Varies by programme; most close October-January",
    "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
    "fit": "Several programmes combine data science with health.",
    "verified": true
@@ -187,7 +226,7 @@
     "Age limits apply"
    ],
    "deadline": null,
-   "deadline_note": "2027 call not yet open. Official calendar gives an annual window of 10 January – 20 February.",
+   "deadline_note": "2027 call not yet open. Official calendar gives an annual window of 10 January, 20 February.",
    "url": "https://www.turkiyeburslari.gov.tr/",
    "fit": "One application covers many universities.",
    "verified": false
@@ -205,10 +244,10 @@
     "Work and leadership experience",
     "Apply to the programme first, then to SI"
    ],
-   "deadline": null,
-   "deadline_note": "Check Ghana is on the 2027/28 country list; SI window reported Feb 2027",
+   "deadline": "2027-02-24",
+   "deadline_note": "Apply to an eligible Swedish master's programme by 15 January 2027, then to SI between 8 and 24 February 2027 (closes 14:59 CET).",
    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
-   "fit": "Rewards work experience — suits a working analyst.",
+   "fit": "Rewards work experience, suits a working analyst.",
    "verified": false
   },
   {
@@ -250,7 +289,7 @@
    "verified": false
   },
   {
-   "title": "Global Korea Scholarship – Graduate 2027",
+   "title": "Global Korea Scholarship: Graduate 2027",
    "type": "scholarship",
    "provider": "Government of Korea (NIIED)",
    "where": "South Korea",
@@ -282,7 +321,7 @@
     "Admitted to a participating programme"
    ],
    "deadline": "2027-02-26",
-   "deadline_note": "Window 1 opens 18 January 2027; Window 2 runs 29 March – 21 May 2027.",
+   "deadline_note": "Window 1 opens 18 January 2027; Window 2 runs 29 March, 21 May 2027.",
    "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
    "fit": "For professionals already working on public health.",
    "verified": true
@@ -302,7 +341,7 @@
    "deadline": null,
    "deadline_note": "2027/28 intake not yet published; last deadline was 15 March",
    "url": "https://aims.edu.gh/application/masters-in-mathematical-sciences-application/",
-   "fit": "Builds the modelling skills behind malaria work — and AIMS Ghana is in-country.",
+   "fit": "Builds the modelling skills behind malaria work, and AIMS Ghana is in-country.",
    "verified": false
   },
   {
@@ -338,7 +377,7 @@
     "Apply through the US Embassy"
    ],
    "deadline": null,
-   "deadline_note": "2027/28 dates not confirmed — check the US Embassy Ghana page.",
+   "deadline_note": "2027/28 dates not confirmed, check the US Embassy Ghana page.",
    "url": "https://foreign.fulbrightonline.org/",
    "fit": "US MPH or biostatistics programmes.",
    "verified": false
@@ -356,7 +395,7 @@
     "Strict age limits (e.g. master's: men 25, women 28)"
    ],
    "deadline": null,
-   "deadline_note": "2027/28 call not yet seen; last call ran 15 Nov–15 Dec",
+   "deadline_note": "2027/28 call not yet seen; last call ran 15 Nov-15 Dec",
    "url": "https://au.int/en/announcements",
    "fit": "Fully funded African option if within the age limits.",
    "verified": false
@@ -394,7 +433,7 @@
     "Three years of university study"
    ],
    "deadline": null,
-   "deadline_note": "Rolling — each vacancy has its own deadline.",
+   "deadline_note": "Rolling, each vacancy has its own deadline.",
    "url": "https://www.who.int/careers/internships",
    "fit": "Health-data internships at WHO AFRO or the Ghana office.",
    "verified": true
@@ -484,16 +523,16 @@
     "Contribute during the contribution period"
    ],
    "deadline": null,
-   "deadline_note": "December 2026 round is closed. The May 2027 round is not yet announced — join their announcement list.",
+   "deadline_note": "December 2026 round is closed. The May 2027 round is not yet announced, join their announcement list.",
    "url": "https://www.outreachy.org/",
    "fit": "Paid remote internship that builds a public code record.",
    "verified": true
   },
   {
-   "title": "ECA Innovation Café – African AI Innovations",
+   "title": "ECA Innovation Café: African AI Innovations",
    "type": "competition",
    "provider": "UNECA, ITU, Research ICT Africa",
-   "where": "Accra (2–5 November 2026)",
+   "where": "Accra (2 to 5 November 2026)",
    "level": "Prototype or deployed",
    "fields": "AI for health, agriculture, public services",
    "funding": "Showcase to policymakers",
@@ -520,7 +559,7 @@
     "Two-page concept note plus CV"
    ],
    "deadline": "2026-12-06",
-   "deadline_note": "Regular round closed 15 Nov 2026; extension round listed to 6 Dec 2026 (midnight PT) — confirm on d-prize.org.",
+   "deadline_note": "Regular round closed 15 Nov 2026; extension round listed to 6 Dec 2026 (midnight PT), confirm on d-prize.org.",
    "url": "https://d-prize.org/",
    "fit": "A venture delivering malaria prevention in the Volta Region.",
    "verified": false
@@ -553,7 +592,7 @@
    "funding": "Clarendon or Weidenfeld-Hoffmann: full fees and living grant",
    "eligibility": [
     "Quantitative or health-related bachelor's",
-    "Apply to the course by the deadline — scholarships considered automatically",
+    "Apply to the course by the deadline, scholarships considered automatically",
     "Strong academic record"
    ],
    "deadline": "2026-12-01",
@@ -605,7 +644,7 @@
    "where": "Saudi Arabia",
    "level": "Master's & PhD",
    "fields": "Statistics, Computer Science, Applied Maths, Environmental Science",
-   "funding": "Admitted students are normally fully funded — confirm on the offer",
+   "funding": "Admitted students are normally fully funded, confirm on the offer",
    "eligibility": [
     "STEM bachelor's",
     "Strong academic record",
@@ -627,11 +666,11 @@
    "funding": "Monthly allowance, travel, insurance, housing support",
    "eligibility": [
     "Non-French national",
-    "Nominated by a French university — you cannot apply directly",
+    "Nominated by a French university, you cannot apply directly",
     "Admission to a French master's or PhD"
    ],
    "deadline": "2027-01-08",
-   "deadline_note": "Universities' internal deadlines are earlier — contact programmes now.",
+   "deadline_note": "Universities' internal deadlines are earlier, contact programmes now.",
    "url": "https://www.campusfrance.org/en/actu/call-for-france-excellence-eiffel-applications-2027",
    "fit": "French master's in public health, epidemiology or data science.",
    "verified": true
@@ -652,7 +691,7 @@
    "deadline": "2027-01-11",
    "deadline_note": "Scholarship round opened 20 October; closes 12:00 GMT.",
    "url": "https://deai.ulb.be/home/students/admission/",
-   "fit": "Builds the engineering side of data work — useful for QuantAI-type tools.",
+   "fit": "Builds the engineering side of data work, useful for QuantAI-type tools.",
    "verified": true
   },
   {
@@ -674,7 +713,7 @@
    "verified": true
   },
   {
-   "title": "UNICEF Ghana National Intern – Child Rights Monitoring",
+   "title": "UNICEF Ghana National Intern: Child Rights Monitoring",
    "type": "internship",
    "provider": "UNICEF Ghana",
    "where": "Accra",
@@ -687,7 +726,7 @@
     "Data collection and analysis experience"
    ],
    "deadline": null,
-   "deadline_note": "Listed as open; no closing date shown — apply soon.",
+   "deadline_note": "Listed as open; no closing date shown, apply soon.",
    "url": "https://jobs.unicef.org/ci/en-us/job/585006/national-internship-child-rights-monitoring-crm-accraghana",
    "fit": "Paid UN data internship in Ghana.",
    "verified": true
@@ -747,7 +786,7 @@
    "deadline": "2027-01-11",
    "deadline_note": "Rounds close 2 Nov 2026, 11 Jan 2027 and 1 Mar 2027 (23:59 UK). Contact a supervisor first.",
    "url": "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/grants-scholarships/presidents-phd/",
-   "fit": "Imperial's infectious disease modelling centre is a natural home for malaria–climate research.",
+   "fit": "Imperial's infectious disease modelling centre is a natural home for malaria-climate research.",
    "verified": true
   },
   {
@@ -798,7 +837,7 @@
    "eligibility": [
     "STEM bachelor's (CS, engineering, maths or related)",
     "CGPA about 3.0+ out of 4",
-    "English test, statement of purpose, 2–3 referees",
+    "English test, statement of purpose, 2 to 3 referees",
     "Online screening exam"
    ],
    "deadline": "2026-12-15",
@@ -808,13 +847,13 @@
    "verified": true
   },
   {
-   "title": "Erasmus Mundus GEM MSc – Geo-information Science and Earth Observation",
+   "title": "Erasmus Mundus GEM MSc: Geo-information Science and Earth Observation",
    "type": "scholarship",
    "provider": "ITC Twente with UCLouvain, Lund and Tartu",
    "where": "Netherlands, Belgium, Sweden, Estonia",
    "level": "Master's",
    "fields": "GIS, remote sensing, environmental modelling",
-   "funding": "Erasmus Mundus scholarships (about 16–20 per intake)",
+   "funding": "Erasmus Mundus scholarships (about 16 to 20 per intake)",
    "eligibility": [
     "First or upper-second-class bachelor's",
     "Valid English test before the deadline",
@@ -828,7 +867,7 @@
    "verified": true
   },
   {
-   "title": "Mastercard Foundation Scholars Program – UC Berkeley",
+   "title": "Mastercard Foundation Scholars Program: UC Berkeley",
    "type": "scholarship",
    "provider": "UC Berkeley / Mastercard Foundation",
    "where": "USA",
@@ -848,7 +887,7 @@
    "verified": true
   },
   {
-   "title": "Mastercard Foundation Scholars Program – Sciences Po (Master's)",
+   "title": "Mastercard Foundation Scholars Program: Sciences Po (Master's)",
    "type": "scholarship",
    "provider": "Sciences Po / Mastercard Foundation",
    "where": "Paris, France",
@@ -999,13 +1038,13 @@
     "Final-year status not stated on page"
    ],
    "deadline": null,
-   "deadline_note": "2027 call not yet published; 2026 call ran Jan–March",
+   "deadline_note": "2027 call not yet published; 2026 call ran Jan-March",
    "url": "https://hea.ie/policy/internationalisation/goi-ies",
    "fit": "Fee waiver plus stipend for a one-year Irish MSc",
    "verified": false
   },
   {
-   "title": "Yenching Scholars – Master's in China Studies (2027)",
+   "title": "Yenching Scholars: Master's in China Studies (2027)",
    "type": "scholarship",
    "provider": "Yenching Academy, Peking University",
    "where": "Beijing, China",
@@ -1061,7 +1100,7 @@
    "verified": true
   },
   {
-   "title": "Zindi: GenAI for Good Challenge – Cities Edition",
+   "title": "Zindi: GenAI for Good Challenge: Cities Edition",
    "type": "competition",
    "provider": "IEEE HTB and UNDP, on Zindi",
    "where": "Online",
@@ -1069,7 +1108,7 @@
    "fields": "Generative AI over documents, tables and maps",
    "funding": "Winners can get USD 10,000 prototype plus up to USD 30,000 pilot",
    "eligibility": [
-    "Teams of 2–4",
+    "Teams of 2 to 4",
     "Age 18+"
    ],
    "deadline": "2026-12-13",
@@ -1115,7 +1154,7 @@
    "verified": true
   },
   {
-   "title": "CEGA Fellowship Program 2027–28 (UC Berkeley)",
+   "title": "CEGA Fellowship Program 2027/28 (UC Berkeley)",
    "type": "fellowship",
    "provider": "Center for Effective Global Action, UC Berkeley",
    "where": "Berkeley, USA (16 weeks)",
@@ -1130,7 +1169,7 @@
    "deadline": "2027-01-17",
    "deadline_note": "17 January 2027, 5 pm GMT. Info webinar 2 December 2026. Fall 2027 or Spring 2028 cohort.",
    "url": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
-   "fit": "Practitioner track suits an applied health data analyst — needs a master's first.",
+   "fit": "Practitioner track suits an applied health data analyst, needs a master's first.",
    "verified": true
   }
  ]
