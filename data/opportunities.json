@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "items": [
   {
    "title": "WAHO Master's and Doctoral Scholarships in Public Health",
@@ -137,25 +137,6 @@
    "verified": true
   },
   {
-   "title": "Mastercard Foundation AfOx Scholarship (Oxford MBA)",
-   "type": "scholarship",
-   "provider": "Africa Oxford Initiative / Saïd Business School",
-   "where": "United Kingdom",
-   "level": "Master's",
-   "fields": "MBA only",
-   "funding": "Full fees plus living grant of at least £21,805",
-   "eligibility": [
-    "African citizen resident in Africa",
-    "No previous master's degree",
-    "Commitment to Africa's development"
-   ],
-   "deadline": "2027-01-06",
-   "deadline_note": "Up to three awards.",
-   "url": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/afox-graduate-scholarships",
-   "fit": "Only if moving towards health-tech or social enterprise leadership.",
-   "verified": true
-  },
-  {
    "title": "Europubhealth+ Erasmus Mundus Master in Public Health",
    "type": "scholarship",
    "provider": "European Commission / Europubhealth+",
@@ -226,7 +207,7 @@
     "Age limits apply"
    ],
    "deadline": null,
-   "deadline_note": "2027 call not yet open. Official calendar gives an annual window of 10 January, 20 February.",
+   "deadline_note": "2027 call not yet open. Official calendar gives the annual window as 10 January to 20 February.",
    "url": "https://www.turkiyeburslari.gov.tr/",
    "fit": "One application covers many universities.",
    "verified": false
@@ -439,24 +420,6 @@
    "verified": true
   },
   {
-   "title": "UN Online Volunteering",
-   "type": "training",
-   "provider": "United Nations Volunteers",
-   "where": "Remote",
-   "level": "Any level",
-   "fields": "Data analysis, research",
-   "funding": "Unpaid",
-   "eligibility": [
-    "18 or over",
-    "Register on the UNV platform"
-   ],
-   "deadline": null,
-   "deadline_note": "Ongoing.",
-   "url": "https://www.unv.org/become-online-volunteer",
-   "fit": "Adds UN assignments to a CV without relocating.",
-   "verified": true
-  },
-  {
    "title": "ALX Data Analytics",
    "type": "training",
    "provider": "ALX Africa",
@@ -599,24 +562,6 @@
    "deadline_note": "Closes 12:00 UK time.",
    "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-modelling-for-global-health",
    "fit": "Matches malaria risk modelling almost exactly.",
-   "verified": true
-  },
-  {
-   "title": "ETH Zurich Excellence Scholarship (ESOP)",
-   "type": "scholarship",
-   "provider": "ETH Zurich",
-   "where": "Switzerland",
-   "level": "Master's",
-   "fields": "All ETH master's, e.g. Data Science, Statistics",
-   "funding": "Living and study costs plus tuition waiver",
-   "eligibility": [
-    "Top of class in your bachelor's",
-    "Apply for an ETH master's in the November window"
-   ],
-   "deadline": "2026-11-30",
-   "deadline_note": "Submit with your master's application by 23:59 CET.",
-   "url": "https://ethz.ch/en/studies/master/application/dates.html",
-   "fit": "Route into ETH's MSc Data Science or Statistics.",
    "verified": true
   },
   {
@@ -887,45 +832,6 @@
    "verified": true
   },
   {
-   "title": "Mastercard Foundation Scholars Program: Sciences Po (Master's)",
-   "type": "scholarship",
-   "provider": "Sciences Po / Mastercard Foundation",
-   "where": "Paris, France",
-   "level": "Master's",
-   "fields": "Public policy, social sciences",
-   "funding": "Covers full financial need",
-   "eligibility": [
-    "African citizen, no non-African second nationality",
-    "Under 35 on 1 September 2027",
-    "No existing master's",
-    "Bachelor's from a listed institution"
-   ],
-   "deadline": "2026-12-14",
-   "deadline_note": "Earlier round 23 November 2026; results April 2027.",
-   "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/mastercard-foundation-scholarships/graduate-study/",
-   "fit": "Worth it if he wants a health or data policy route.",
-   "verified": true
-  },
-  {
-   "title": "Zindi: Underwater Vessel Noise Challenge",
-   "type": "competition",
-   "provider": "Zindi / French Embassy in South Africa",
-   "where": "Remote",
-   "level": "Any level",
-   "fields": "Signal processing, machine learning, regression",
-   "funding": "USD 5,000 total, incl. two USD 1,000 write-up prizes",
-   "eligibility": [
-    "Open to all",
-    "Teams of up to four",
-    "Open-source tools only"
-   ],
-   "deadline": "2026-12-13",
-   "deadline_note": "Results 29 January 2027. Zindi has moved to zindi.world.",
-   "url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
-   "fit": "Paid ML practice and portfolio piece; write-up prizes reward clear analysis.",
-   "verified": true
-  },
-  {
    "title": "DHIS2 Online Academy fundamentals courses",
    "type": "training",
    "provider": "HISP Centre, University of Oslo",
@@ -1044,24 +950,6 @@
    "verified": false
   },
   {
-   "title": "Yenching Scholars: Master's in China Studies (2027)",
-   "type": "scholarship",
-   "provider": "Yenching Academy, Peking University",
-   "where": "Beijing, China",
-   "level": "Master's",
-   "fields": "China Studies incl. economics, management, politics",
-   "funding": "Full tuition, housing, monthly stipend, return flight, field study",
-   "eligibility": [
-    "Bachelor's in any field by Aug 2027",
-    "International applicants"
-   ],
-   "deadline": "2026-11-30",
-   "deadline_note": "09:00 Beijing time, so effectively 29 Nov in Ghana",
-   "url": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-   "fit": "Fully funded and open to any degree; needs a health-policy angle",
-   "verified": true
-  },
-  {
    "title": "TU Delft Justus & Louise van Effen Excellence Scholarship",
    "type": "scholarship",
    "provider": "TU Delft",
@@ -1170,6 +1058,82 @@
    "deadline_note": "17 January 2027, 5 pm GMT. Info webinar 2 December 2026. Fall 2027 or Spring 2028 cohort.",
    "url": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
    "fit": "Practitioner track suits an applied health data analyst, needs a master's first.",
+   "verified": true
+  },
+  {
+   "title": "Erasmus Mundus EDISS: European Master in Data Science (2027 to 2029)",
+   "type": "scholarship",
+   "provider": "EDISS consortium (Aalto, Åbo Akademi, KTH, Eötvös Loránd, Rennes)",
+   "where": "Finland, Sweden, Hungary, France",
+   "level": "Master's",
+   "fields": "Data science, data engineering, machine learning",
+   "funding": "Erasmus Mundus and EDISS scholarships (full EMJM package)",
+   "eligibility": [
+    "Bachelor's, ideally in CS, software engineering or applied maths",
+    "IELTS or TOEFL (on-site test, not online)",
+    "Video answer and scanned colour PDFs via Studyinfo.fi"
+   ],
+   "deadline": "2027-01-12",
+   "deadline_note": "Scholarship round 16 Nov 2026 to 12 Jan 2027, 15:00 Helsinki time. Fee-waiver and self-funded rounds follow in Feb to Apr 2027.",
+   "url": "https://www.master-ediss.eu/application-process/",
+   "fit": "Funded data science master's that builds on his Python modelling and QuantAI work.",
+   "verified": true
+  },
+  {
+   "title": "Mozilla Foundation Fellowship 2027/28",
+   "type": "fellowship",
+   "provider": "Mozilla Foundation",
+   "where": "Global (embedded or independent track)",
+   "level": "Early-career to established practitioners",
+   "fields": "Trustworthy technology, AI, data, public-interest tech",
+   "funding": "Up to USD 125,000 over 12 months",
+   "eligibility": [
+    "People who have shipped work but are not yet widely known, or recognised leaders",
+    "Letter of Intent first",
+    "10 fellowships"
+   ],
+   "deadline": "2026-12-17",
+   "deadline_note": "Letters of Intent close 17 Dec 2026, 11:59 pm Pacific. Fellowships start June 2027.",
+   "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/",
+   "fit": "QuantAI, a free open statistics tool for African researchers, fits the public-interest tech brief.",
+   "verified": true
+  },
+  {
+   "title": "Manchester International Partnership PhD Studentships (2027 entry)",
+   "type": "scholarship",
+   "provider": "University of Manchester, Faculty of Biology, Medicine and Health",
+   "where": "Manchester, UK, plus a European partner institution",
+   "level": "PhD",
+   "fields": "Biology, medicine and health, incl. population health and data",
+   "funding": "Fully funded 4 years: UKRI stipend, home or international fees, GBP 5,000 a year research grant, GBP 1,000 travel",
+   "eligibility": [
+    "2:1 or equivalent in a relevant subject",
+    "Open to international applicants (exceptional candidates only)",
+    "English language requirement; visa and relocation not covered"
+   ],
+   "deadline": "2026-12-11",
+   "deadline_note": "Open 13 Nov to 11 Dec 2026. Interviews from 22 Feb 2027. Projects listed on FindAPhD.",
+   "url": "https://www.bmh.manchester.ac.uk/study/research/funding-fees/funded-programmes/international-partnership-phd/",
+   "fit": "Rare UK PhD that covers international fees; pick a population health or modelling project.",
+   "verified": true
+  },
+  {
+   "title": "Generation Ghana Data Analyst programme",
+   "type": "training",
+   "provider": "Generation Ghana with the Mastercard Foundation",
+   "where": "Accra or Kumasi (hybrid, 14 weeks)",
+   "level": "Graduates aged 18 to 35",
+   "fields": "Data analysis, Excel, SQL, Power BI, job readiness",
+   "funding": "Free",
+   "eligibility": [
+    "Aged 18 to 35",
+    "Degree or diploma",
+    "Available 8 hours a day; not a past Generation Ghana learner"
+   ],
+   "deadline": null,
+   "deadline_note": "Next cohorts marked 'coming soon'; register interest on the site.",
+   "url": "https://ghana.generation.org/programs/data-analyst/",
+   "fit": "Free certificate and employer links in Ghana to add to his data analyst CV.",
    "verified": true
   }
  ]
