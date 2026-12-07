@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "items": [
   {
    "title": "WAHO Master's and Doctoral Scholarships in Public Health",
@@ -96,44 +96,6 @@
    "deadline_note": "Apply by your course's funding deadline: 8 December 2026 or 6 January 2027.",
    "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/application-process-timeline",
    "fit": "Fully funded Cambridge MPhil for African applicants, including population health.",
-   "verified": true
-  },
-  {
-   "title": "Weidenfeld-Hoffmann Scholarships (Oxford) 2027/28",
-   "type": "scholarship",
-   "provider": "Weidenfeld-Hoffmann Trust / University of Oxford",
-   "where": "United Kingdom",
-   "level": "Master's",
-   "fields": "Eligible Oxford courses, e.g. Global Health Science & Epidemiology, Social Data Science",
-   "funding": "100% of fees, living grant of at least £21,805, leadership programme",
-   "eligibility": [
-    "Ordinarily resident in an eligible country (Ghana is eligible)",
-    "Apply to an eligible course by its deadline",
-    "Upload the scholarship statement"
-   ],
-   "deadline": "2026-12-01",
-   "deadline_note": "Course deadlines run November-January. MSc Global Health Science & Epidemiology closes 12:00 UK time, 1 December 2026.",
-   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
-   "fit": "Oxford epidemiology and data science MScs, open to Ghanaians.",
-   "verified": true
-  },
-  {
-   "title": "Clarendon Scholarships (Oxford)",
-   "type": "scholarship",
-   "provider": "University of Oxford",
-   "where": "United Kingdom",
-   "level": "Master's & PhD",
-   "fields": "All graduate courses",
-   "funding": "Full fees and living grant",
-   "eligibility": [
-    "Open to all nationalities",
-    "Automatic consideration when you apply by the course deadline",
-    "Academic excellence"
-   ],
-   "deadline": "2026-12-01",
-   "deadline_note": "No separate form. Global Health Science & Epidemiology and Modelling for Global Health close 12:00 UK time, 1 December 2026.",
-   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
-   "fit": "No separate form, apply to the course and you are considered.",
    "verified": true
   },
   {
@@ -510,24 +472,6 @@
    "verified": true
   },
   {
-   "title": "D-Prize Challenge",
-   "type": "grant",
-   "provider": "D-Prize",
-   "where": "Low and middle-income countries",
-   "level": "First-time founders",
-   "fields": "Distributing proven health and anti-poverty interventions",
-   "funding": "Up to USD 20,000 seed funding",
-   "eligibility": [
-    "New organisation",
-    "Two-page concept note plus CV"
-   ],
-   "deadline": "2026-12-06",
-   "deadline_note": "Regular round closed 15 Nov 2026; extension round listed to 6 Dec 2026 (midnight PT), confirm on d-prize.org.",
-   "url": "https://d-prize.org/",
-   "fit": "A venture delivering malaria prevention in the Volta Region.",
-   "verified": false
-  },
-  {
    "title": "TEF Entrepreneurship Programme",
    "type": "grant",
    "provider": "Tony Elumelu Foundation",
@@ -543,25 +487,6 @@
    "deadline_note": "Opens 1 January 2027, closes 1 March.",
    "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
    "fit": "Seed money to grow a data services business.",
-   "verified": true
-  },
-  {
-   "title": "Oxford MSc Modelling for Global Health",
-   "type": "scholarship",
-   "provider": "University of Oxford (Clarendon / Weidenfeld-Hoffmann)",
-   "where": "United Kingdom",
-   "level": "Master's",
-   "fields": "Infectious disease modelling, global health",
-   "funding": "Clarendon or Weidenfeld-Hoffmann: full fees and living grant",
-   "eligibility": [
-    "Quantitative or health-related bachelor's",
-    "Apply to the course by the deadline, scholarships considered automatically",
-    "Strong academic record"
-   ],
-   "deadline": "2026-12-01",
-   "deadline_note": "Closes 12:00 UK time.",
-   "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-modelling-for-global-health",
-   "fit": "Matches malaria risk modelling almost exactly.",
    "verified": true
   },
   {
@@ -697,25 +622,6 @@
    "verified": true
   },
   {
-   "title": "Hong Kong PhD Fellowship Scheme 2027/28",
-   "type": "scholarship",
-   "provider": "Research Grants Council, Hong Kong",
-   "where": "Hong Kong",
-   "level": "PhD",
-   "fields": "All fields, incl. statistics, data science, public health",
-   "funding": "HK$344,400/year stipend, tuition waiver at many universities, conference grant",
-   "eligibility": [
-    "Open to all nationalities",
-    "Strong academic and research record",
-    "Apply to the RGC portal and a Hong Kong university"
-   ],
-   "deadline": "2026-12-01",
-   "deadline_note": "RGC initial application closes 1 December 2026, 12:00 noon HKT; university forms close the same day.",
-   "url": "https://www.polyu.edu.hk/gs/prospective-students/hkpfs/",
-   "fit": "Well-funded PhD route for climate-malaria modelling at HKU or CUHK public health.",
-   "verified": true
-  },
-  {
    "title": "Imperial College President's PhD Scholarships 2027/28",
    "type": "scholarship",
    "provider": "Imperial College London",
@@ -732,25 +638,6 @@
    "deadline_note": "Rounds close 2 Nov 2026, 11 Jan 2027 and 1 Mar 2027 (23:59 UK). Contact a supervisor first.",
    "url": "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/grants-scholarships/presidents-phd/",
    "fit": "Imperial's infectious disease modelling centre is a natural home for malaria-climate research.",
-   "verified": true
-  },
-  {
-   "title": "Eric Bleumink Fund (University of Groningen)",
-   "type": "scholarship",
-   "provider": "University of Groningen",
-   "where": "Groningen, Netherlands",
-   "level": "Master's",
-   "fields": "Any Groningen Master's, incl. data science and public health",
-   "funding": "Full: tuition, travel, living costs, books, insurance",
-   "eligibility": [
-    "Ghanaian nationals eligible",
-    "Excellent grades and English",
-    "No other means of funding"
-   ],
-   "deadline": "2026-12-01",
-   "deadline_note": "No separate form: complete the Master's application before 1 December; the university nominates candidates.",
-   "url": "https://www.rug.nl/education/scholarships/eric-bleumink-fund",
-   "fit": "Fully funded route into strong Dutch data science and health programmes.",
    "verified": true
   },
   {
@@ -950,44 +837,6 @@
    "verified": false
   },
   {
-   "title": "TU Delft Justus & Louise van Effen Excellence Scholarship",
-   "type": "scholarship",
-   "provider": "TU Delft",
-   "where": "Delft, Netherlands",
-   "level": "Master's",
-   "fields": "Any 2-year TU Delft MSc, e.g. Computer Science, Applied Mathematics",
-   "funding": "Full tuition plus a living-cost contribution, renewable for year 2",
-   "eligibility": [
-    "International applicant",
-    "Top of graduating class",
-    "Full MSc application by deadline"
-   ],
-   "deadline": "2026-12-01",
-   "deadline_note": "23:59 CET; MSc application, scholarship form, reference and English test all due",
-   "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships",
-   "fit": "Strong CS or data MSc for a Python developer with a top record",
-   "verified": true
-  },
-  {
-   "title": "Johns Hopkins PhD in Epidemiology",
-   "type": "scholarship",
-   "provider": "Johns Hopkins Bloomberg School of Public Health",
-   "where": "Baltimore, USA",
-   "level": "PhD",
-   "fields": "Epidemiology incl. infectious disease and environmental epidemiology",
-   "funding": "Full tuition up to 4 years, health insurance, stipend (minimum USD 52,000/yr)",
-   "eligibility": [
-    "Bachelor's accepted; Master's recommended",
-    "One year of related full-time work",
-    "Maths and science background"
-   ],
-   "deadline": "2026-12-01",
-   "deadline_note": "For autumn 2027 entry",
-   "url": "https://publichealth.jhu.edu/departments/epidemiology/programs/faqs",
-   "fit": "Funded PhD that suits malaria-climate modelling; accepts a BSc",
-   "verified": true
-  },
-  {
    "title": "Zindi: GenAI for Good Challenge: Cities Edition",
    "type": "competition",
    "provider": "IEEE HTB and UNDP, on Zindi",
@@ -1134,6 +983,63 @@
    "deadline_note": "Next cohorts marked 'coming soon'; register interest on the site.",
    "url": "https://ghana.generation.org/programs/data-analyst/",
    "fit": "Free certificate and employer links in Ghana to add to his data analyst CV.",
+   "verified": true
+  },
+  {
+   "title": "Ghent University Doctoral Scholarships for Global South Candidates (2027 call)",
+   "type": "scholarship",
+   "provider": "Ghent University Special Research Fund (BOF)",
+   "where": "Belgium and home institution (sandwich PhD)",
+   "level": "PhD",
+   "fields": "Any field, including public health, statistics, data science",
+   "funding": "UGent funds 24 of 48 months (time in Ghent); home partner must fund the other 24 months",
+   "eligibility": [
+    "National of a country on the 2027 Global South list (check Ghana on the list)",
+    "Joint application with a UGent promotor and a promotor at a home institution",
+    "No application without a UGent promotor"
+   ],
+   "deadline": "2027-02-09",
+   "deadline_note": "General deadline 9 February 2027; exception requests before 15 January 2027. Results from 12 May 2027; start 1 October 2027.",
+   "url": "https://www.ugent.be/en/research/funding/bof/dos",
+   "fit": "Sandwich PhD for malaria and climate modelling if a Ghanaian institution co-funds.",
+   "verified": true
+  },
+  {
+   "title": "Last Mile Health: MERL Specialist (Accra)",
+   "type": "job",
+   "provider": "Last Mile Health",
+   "where": "Accra, Ghana (hybrid)",
+   "level": "Bachelor's required, master's preferred",
+   "fields": "Monitoring, evaluation, research and learning for community health",
+   "funding": "Salaried post",
+   "eligibility": [
+    "Ghanaian national based in Accra",
+    "Degree in public health, M&E, epidemiology or related; MERL experience in global health",
+    "DHIS2 data extraction and quantitative and qualitative methods"
+   ],
+   "deadline": null,
+   "deadline_note": "Open on the official job board; applications reviewed on a rolling basis, so apply early.",
+   "url": "https://lastmilehealth.applytojob.com/apply/jobs/details/K0DkQBfVz2",
+   "fit": "Uses his public health data, DHIS2-style reporting and dashboard skills.",
+   "verified": true
+  },
+  {
+   "title": "Imperial College School of Public Health Master's Scholarships 2027/28",
+   "type": "scholarship",
+   "provider": "Imperial College London",
+   "where": "London, UK (or online)",
+   "level": "Master's",
+   "fields": "MPH, MSc Epidemiology, MSc Health Data Analytics and Machine Learning",
+   "funding": "Online MPH: full tuition for overseas students. On-campus awards cover tuition up to the Home rate only.",
+   "eligibility": [
+    "Apply to an eligible programme first, starting October 2027",
+    "Meet entry requirements; offer needed before award",
+    "UK, EU and overseas applicants"
+   ],
+   "deadline": "2027-04-30",
+   "deadline_note": "Scholarship deadline 30 April 2027, 23:59 UK time; outcomes in June 2027.",
+   "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/school-of-public-health-masters-scholarships-20272028.php",
+   "fit": "Online MPH lets him study while keeping his Ghana work; HDA-ML matches his data skills.",
    "verified": true
   }
  ]
