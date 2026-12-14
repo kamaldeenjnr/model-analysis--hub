@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "items": [
   {
    "title": "WAHO Master's and Doctoral Scholarships in Public Health",
@@ -16,10 +16,10 @@
     "Research project written in two of English, French or Portuguese"
    ],
    "deadline": "2026-12-31",
-   "deadline_note": "Most listings give 31 December 2026 (extended); some show 30 November for the PhD call. Confirm on WAHO's official call before applying.",
-   "url": "https://www.wahooas.org/",
+   "deadline_note": "Extended deadline 31 December 2026 for both Master's and PhD. Apply via the online form linked on WAHO's call page.",
+   "url": "https://www.wahooas.org/web-ooas/news/call-applications-36-doctoral-and-masters-scholarships-public-health-2026-2027",
    "fit": "Strong fit: a Ghanaian BPH graduate with public health data experience.",
-   "verified": false
+   "verified": true
   },
   {
    "title": "Mercor expert roles (remote AI training and evaluation)",
@@ -38,64 +38,6 @@
    "deadline_note": "Rolling. Roles open and close often; check weekly. Never pay a fee to join.",
    "url": "https://www.mercor.com/experts/",
    "fit": "Uses health data and analysis skills for flexible remote income.",
-   "verified": true
-  },
-  {
-   "title": "Commonwealth Shared Scholarships",
-   "type": "scholarship",
-   "provider": "Commonwealth Scholarship Commission and UK universities",
-   "where": "United Kingdom",
-   "level": "Master's",
-   "fields": "Approved master's courses, many in health and development",
-   "funding": "Full tuition, airfare, monthly stipend, thesis and travel grants",
-   "eligibility": [
-    "Citizen of and resident in an eligible low or middle-income Commonwealth country",
-    "First degree at 2:1 or above",
-    "Not studied or worked a year or more in a high-income country",
-    "Apply to the university and through CSC Central"
-   ],
-   "deadline": "2026-12-08",
-   "deadline_note": "CSC applications open 10 November and close 8 December 2026, 16:00 GMT. Apply to the university too, each sets its own course deadline.",
-   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
-   "fit": "For candidates who have not studied abroad before.",
-   "verified": true
-  },
-  {
-   "title": "Gates Cambridge Scholarship 2027/28",
-   "type": "scholarship",
-   "provider": "Gates Cambridge Trust",
-   "where": "United Kingdom (Cambridge)",
-   "level": "Master's & PhD",
-   "fields": "Any full-time postgraduate course at Cambridge",
-   "funding": "Full cost: fees, maintenance, airfare, visa",
-   "eligibility": [
-    "Non-UK citizen",
-    "Apply for a full-time Cambridge course and tick the Gates box",
-    "Outstanding intellect, leadership and commitment to improving lives"
-   ],
-   "deadline": "2026-12-08",
-   "deadline_note": "8 December 2026 or 6 January 2027, depending on the course's funding deadline.",
-   "url": "https://www.gatescambridge.org/apply/timeline/",
-   "fit": "MPhil or PhD in epidemiology or population health.",
-   "verified": true
-  },
-  {
-   "title": "Mastercard Foundation Scholars Program: Cambridge",
-   "type": "scholarship",
-   "provider": "Mastercard Foundation / University of Cambridge",
-   "where": "United Kingdom",
-   "level": "Master's",
-   "fields": "One-year master's courses (not MBA/MFin/MAcc/MCL)",
-   "funding": "Full tuition, maintenance allowance, programme support",
-   "eligibility": [
-    "Citizen of an African country",
-    "Living in Africa (some exceptions)",
-    "Meet the course's academic requirements"
-   ],
-   "deadline": "2026-12-08",
-   "deadline_note": "Apply by your course's funding deadline: 8 December 2026 or 6 January 2027.",
-   "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/application-process-timeline",
-   "fit": "Fully funded Cambridge MPhil for African applicants, including population health.",
    "verified": true
   },
   {
@@ -135,25 +77,6 @@
    "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
    "fit": "Several programmes combine data science with health.",
    "verified": true
-  },
-  {
-   "title": "Stipendium Hungaricum 2027/28",
-   "type": "scholarship",
-   "provider": "Government of Hungary with Ghana Scholarships Secretariat",
-   "where": "Hungary",
-   "level": "Master's & PhD",
-   "fields": "Data science, computer science, public health and more",
-   "funding": "Tuition, stipend, housing, insurance",
-   "eligibility": [
-    "Ghanaian resident in Ghana",
-    "Master's 35 or under; PhD 45 or under",
-    "Second Class Upper, 2 years' experience, national service done"
-   ],
-   "deadline": null,
-   "deadline_note": "2027/28 call not yet published; usually closes mid-January",
-   "url": "https://stipendiumhungaricum.hu/apply_timeline/",
-   "fit": "Many English-taught data and health degrees.",
-   "verified": false
   },
   {
    "title": "Türkiye Bursları 2027",
@@ -837,24 +760,6 @@
    "verified": false
   },
   {
-   "title": "Zindi: GenAI for Good Challenge: Cities Edition",
-   "type": "competition",
-   "provider": "IEEE HTB and UNDP, on Zindi",
-   "where": "Online",
-   "level": "Open",
-   "fields": "Generative AI over documents, tables and maps",
-   "funding": "Winners can get USD 10,000 prototype plus up to USD 30,000 pilot",
-   "eligibility": [
-    "Teams of 2 to 4",
-    "Age 18+"
-   ],
-   "deadline": "2026-12-13",
-   "deadline_note": "Phase 1 closes 13 Dec; results 14 Dec",
-   "url": "https://zindi.world/competitions/GenAI-for-Good-Challenge",
-   "fit": "Uses his Python, web and geospatial skills; needs a team",
-   "verified": true
-  },
-  {
    "title": "Erasmus Mundus MSc in Geospatial Technologies (GEOTECH)",
    "type": "scholarship",
    "provider": "Universitat Jaume I and partners",
@@ -948,25 +853,6 @@
    "verified": true
   },
   {
-   "title": "Manchester International Partnership PhD Studentships (2027 entry)",
-   "type": "scholarship",
-   "provider": "University of Manchester, Faculty of Biology, Medicine and Health",
-   "where": "Manchester, UK, plus a European partner institution",
-   "level": "PhD",
-   "fields": "Biology, medicine and health, incl. population health and data",
-   "funding": "Fully funded 4 years: UKRI stipend, home or international fees, GBP 5,000 a year research grant, GBP 1,000 travel",
-   "eligibility": [
-    "2:1 or equivalent in a relevant subject",
-    "Open to international applicants (exceptional candidates only)",
-    "English language requirement; visa and relocation not covered"
-   ],
-   "deadline": "2026-12-11",
-   "deadline_note": "Open 13 Nov to 11 Dec 2026. Interviews from 22 Feb 2027. Projects listed on FindAPhD.",
-   "url": "https://www.bmh.manchester.ac.uk/study/research/funding-fees/funded-programmes/international-partnership-phd/",
-   "fit": "Rare UK PhD that covers international fees; pick a population health or modelling project.",
-   "verified": true
-  },
-  {
    "title": "Generation Ghana Data Analyst programme",
    "type": "training",
    "provider": "Generation Ghana with the Mastercard Foundation",
@@ -1040,6 +926,84 @@
    "deadline_note": "Scholarship deadline 30 April 2027, 23:59 UK time; outcomes in June 2027.",
    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/school-of-public-health-masters-scholarships-20272028.php",
    "fit": "Online MPH lets him study while keeping his Ghana work; HDA-ML matches his data skills.",
+   "verified": true
+  },
+  {
+   "title": "CAS-ANSO Scholarship 2027 (Master's and PhD in China)",
+   "type": "scholarship",
+   "provider": "Alliance of International Science Organizations (ANSO) with the Chinese Academy of Sciences",
+   "where": "China (UCAS, USTC or CAS institutes)",
+   "level": "Master's & PhD",
+   "fields": "Sciences and technology, incl. data, computing and life sciences",
+   "funding": "Tuition waiver; stipend CNY 3,000/month (Master's) or CNY 6,000-7,000/month (PhD); insurance; one international trip; visa allowance",
+   "eligibility": [
+    "Not a Chinese citizen",
+    "Master's: born on or after 1 January 1997",
+    "PhD: born on or after 1 January 1992",
+    "Apply through the UCAS or USTC admission system and tick the CAS-ANSO Scholarship"
+   ],
+   "deadline": "2027-02-28",
+   "deadline_note": "Opened 17 November 2026. Applicants and referees must submit by 28 February 2027 (Beijing time).",
+   "url": "https://www.anso.org.cn/Announcements/202611/t20261117_865081.html",
+   "fit": "Fully funded science degree with a long window; check the age limit first.",
+   "verified": true
+  },
+  {
+   "title": "GiveDirectly: Operations Associate (Research), remote",
+   "type": "job",
+   "provider": "GiveDirectly",
+   "where": "Remote (Ghana is a priority hiring country)",
+   "level": "Associate, 2-3 years' experience",
+   "fields": "Research operations, M&E support, compliance",
+   "funding": "Salary; benchmark shared during hiring for non-US/UK/Kenya hires",
+   "eligibility": [
+    "Bachelor's degree",
+    "2-3 years in operations, programme or project administration",
+    "At least 3 hours' overlap with East Africa time",
+    "Fluent English"
+   ],
+   "deadline": null,
+   "deadline_note": "Rolling review from January 2027; apply early.",
+   "url": "https://www.impactpool.org/jobs/1252268",
+   "fit": "Remote research-operations role open to Ghana, using his project and data experience.",
+   "verified": true
+  },
+  {
+   "title": "Strathmore @iLabAfrica Research Scholarship (MSc Data Science and Analytics)",
+   "type": "scholarship",
+   "provider": "Strathmore University, @iLabAfrica",
+   "where": "Nairobi, Kenya",
+   "level": "Master's",
+   "fields": "Data science and analytics; information systems security",
+   "funding": "Full MSc tuition, KSh 15,000 monthly stipend, cafeteria meal allowance",
+   "eligibility": [
+    "First Class or Upper Second Class degree",
+    "Degree in CS, IT, engineering or a closely related field",
+    "Needs a Strathmore postgraduate admission letter",
+    "Nationality rules not stated"
+   ],
+   "deadline": "2027-01-15",
+   "deadline_note": "Applications close 15 January 2027.",
+   "url": "https://ilabafrica.strathmore.edu/research-scholarship/",
+   "fit": "Funded data science MSc with paid research work; a public health degree may need a case for 'closely related'.",
+   "verified": true
+  },
+  {
+   "title": "AMMnet: Applied Malaria Modeling Network",
+   "type": "training",
+   "provider": "Applied Malaria Modeling Network (AMMnet)",
+   "where": "Online, plus annual meeting",
+   "level": "Students to senior modellers",
+   "fields": "Malaria modelling and analytics",
+   "funding": "Free membership; travel awards for the annual meeting in some years",
+   "eligibility": [
+    "Open to people working on malaria data and modelling",
+    "Women and non-Anglophone members encouraged"
+   ],
+   "deadline": null,
+   "deadline_note": "Ongoing. Seminars, hackathon materials and job and PhD alerts shared with members.",
+   "url": "https://www.ammnet.org/activities/activities",
+   "fit": "Direct fit for his malaria-climate modelling; good network for jobs and PhD leads.",
    "verified": true
   }
  ]
