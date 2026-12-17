@@ -2,10 +2,10 @@
 
 > Amadu Kamal (also known as Amadu Kamal Jnr, Kamal Amadu, and kamaldeenjnr on GitHub) is a Ghanaian data analyst and software engineer, and the founder of Model Analysis Hub. He builds websites, statistical and geospatial models, and dashboards, and created QuantAI, a free in-browser data analysis tool.
 
-Amadu Kamal holds a Bachelor of Public Health (Health Information) from the University of Health and Allied Sciences, Ghana, and built his statistics and engineering through courses, mentors and real projects. He combines the statistics needed to build a model you can trust with the engineering needed to turn it into something people use. He is based in Ghana and works with clients remotely.
+Amadu Kamal holds a Bachelor of Public Health (Health Information) from the University of Health and Allied Sciences, Ghana, and built his statistics and engineering through courses, mentors and real projects. He combines the statistics needed to build a model you can trust with the engineering needed to turn it into something people use. He is based in Ghana (GMT) and works remotely with clients and teams worldwide.
 
 - Occupation: Data Analyst, Software Engineer, Founder of Model Analysis Hub
-- Location: Ghana, West Africa
+- Location: Ghana, West Africa (available for remote work worldwide)
 - Email: amadukamal8@gmail.com
 - Phone / WhatsApp: +233 59 558 6430 (https://wa.me/233595586430)
 - LinkedIn: https://www.linkedin.com/in/amadu-kamal-65ab5326a
