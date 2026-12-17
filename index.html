@@ -192,6 +192,48 @@
   </div>
 </section>
 
+<style>
+#opp-band .ob{margin-top:1.6rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.6rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:1.5rem 1.6rem}
+#opp-band .ob-stat{display:flex;flex-direction:column;text-decoration:none;color:inherit;border-right:1px solid var(--line);padding-right:1.6rem}
+#opp-band .ob-stat b{font-family:var(--f-display);font-weight:800;font-size:2.8rem;line-height:1;letter-spacing:-.02em;color:var(--navy)}
+#opp-band .ob-stat span{font-size:.88rem;color:var(--steel);margin-top:.35rem;max-width:12ch}
+#opp-band .ob-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:.55rem;min-width:0}
+#opp-band .ob-list li{min-width:0;display:flex;justify-content:space-between;gap:1rem;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:.5rem}
+#opp-band .ob-list li:last-child{border-bottom:0;padding-bottom:0}
+#opp-band .ob-list a{flex:1 1 auto;min-width:0;text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#opp-band .ob-list a:hover{color:var(--signal)}
+#opp-band .ob-list .d{flex:none;font-family:var(--f-mono);font-size:.78rem;color:var(--signal);white-space:nowrap}
+@media(max-width:860px){#opp-band .ob{grid-template-columns:1fr;gap:1.2rem}#opp-band .ob-stat{border-right:0;border-bottom:1px solid var(--line);padding-right:0;padding-bottom:1rem;flex-direction:row;align-items:baseline;gap:.7rem}#opp-band .ob-stat b{font-size:2.1rem}#opp-band .ob-stat span{max-width:none}}
+</style>
+<section class="section" id="opp-band" aria-label="Opportunities board">
+  <div class="wrap">
+    <div class="split-head">
+      <div class="rv"><p class="label">Opportunities · free</p><h2>Funded scholarships, gathered in one place.</h2></div>
+      <p class="lead rv">A hand-checked board of fully funded master's and PhD scholarships, fellowships and data jobs open to Ghanaians and other Africans. Updated every week, with the closing dates first.</p>
+    </div>
+    <div class="ob rv">
+      <a class="ob-stat" href="/opportunities"><b id="ob-count">—</b><span>open or upcoming right now</span></a>
+      <ul class="ob-list" id="ob-soon" aria-label="Closing soon"><li><a href="/opportunities">Loading the latest openings…</a></li></ul>
+      <a class="btn btn-navy" href="/opportunities">Browse all <svg class="icon go" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var C=document.getElementById('ob-count'),L=document.getElementById('ob-soon');
+  if(!C)return;
+  var t=new Date();t.setHours(0,0,0,0);
+  function days(d){return Math.round((new Date(d+'T00:00:00')-t)/864e5)}
+  function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  fetch('data/opportunities.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
+    var items=(d.items||[]).filter(function(o){return !o.deadline||days(o.deadline)>=0});
+    C.textContent=items.length;
+    var soon=items.filter(function(o){return o.deadline}).sort(function(a,b){return a.deadline<b.deadline?-1:1}).slice(0,3);
+    if(soon.length)L.innerHTML=soon.map(function(o){var n=days(o.deadline);return '<li><a href="/opportunities#opp-'+esc(o.id)+'">'+esc(o.title)+'</a><span class="d">'+(n===0?'today':n+' days')+'</span></li>'}).join('');
+  }).catch(function(){C.textContent='50+';L.innerHTML='<li><a href="/opportunities">See the opportunities board →</a></li>';});
+})();
+</script>
+
 <section class="section on-white" id="contact">
   <div class="wrap contact">
     <div class="rv">

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-17",
  "items": [
   {
    "title": "WAHO Master's and Doctoral Scholarships in Public Health",
@@ -19,7 +19,8 @@
    "deadline_note": "Extended deadline 31 December 2026 for both Master's and PhD. Apply via the online form linked on WAHO's call page.",
    "url": "https://www.wahooas.org/web-ooas/news/call-applications-36-doctoral-and-masters-scholarships-public-health-2026-2027",
    "fit": "Strong fit: a Ghanaian BPH graduate with public health data experience.",
-   "verified": true
+   "verified": true,
+   "id": "waho-master-s-and-doctoral-scholarships-in-public-health"
   },
   {
    "title": "Mercor expert roles (remote AI training and evaluation)",
@@ -38,7 +39,8 @@
    "deadline_note": "Rolling. Roles open and close often; check weekly. Never pay a fee to join.",
    "url": "https://www.mercor.com/experts/",
    "fit": "Uses health data and analysis skills for flexible remote income.",
-   "verified": true
+   "verified": true,
+   "id": "mercor-expert-roles-remote-ai-training-and-evaluation"
   },
   {
    "title": "Europubhealth+ Erasmus Mundus Master in Public Health",
@@ -57,7 +59,8 @@
    "deadline_note": "Scholarship applications close 13:00 CET.",
    "url": "https://www.europubhealth.org/application-procedure",
    "fit": "Two-year public health master's with an epidemiology track.",
-   "verified": true
+   "verified": true,
+   "id": "europubhealth-erasmus-mundus-master-in-public-health"
   },
   {
    "title": "Erasmus Mundus Joint Masters (catalogue)",
@@ -76,7 +79,8 @@
    "deadline_note": "Varies by programme; most close October-January",
    "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
    "fit": "Several programmes combine data science with health.",
-   "verified": true
+   "verified": true,
+   "id": "erasmus-mundus-joint-masters-catalogue"
   },
   {
    "title": "Türkiye Bursları 2027",
@@ -95,7 +99,8 @@
    "deadline_note": "2027 call not yet open. Official calendar gives the annual window as 10 January to 20 February.",
    "url": "https://www.turkiyeburslari.gov.tr/",
    "fit": "One application covers many universities.",
-   "verified": false
+   "verified": false,
+   "id": "t-rkiye-burslar-2027"
   },
   {
    "title": "Swedish Institute Scholarships for Global Professionals",
@@ -114,7 +119,8 @@
    "deadline_note": "Apply to an eligible Swedish master's programme by 15 January 2027, then to SI between 8 and 24 February 2027 (closes 14:59 CET).",
    "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
    "fit": "Rewards work experience, suits a working analyst.",
-   "verified": false
+   "verified": false,
+   "id": "swedish-institute-scholarships-for-global-professionals"
   },
   {
    "title": "MEXT Japanese Government Scholarship",
@@ -133,7 +139,8 @@
    "deadline_note": "Ghana embassy 2027 cycle closed 29 May 2026; 2028 notice expected spring 2027",
    "url": "https://www.gh.emb-japan.go.jp/itpr_ja/11_000001_00551.html",
    "fit": "Strong infectious disease modelling groups.",
-   "verified": false
+   "verified": false,
+   "id": "mext-japanese-government-scholarship"
   },
   {
    "title": "Chinese Government Scholarship (via Ghana Scholarships Authority)",
@@ -152,7 +159,8 @@
    "deadline_note": "No 2027/28 notice yet; watch GSA opportunities page",
    "url": "https://scholarships.gov.gh/opportunities",
    "fit": "A common route into English-taught degrees.",
-   "verified": false
+   "verified": false,
+   "id": "chinese-government-scholarship-via-ghana-scholarships-author"
   },
   {
    "title": "Global Korea Scholarship: Graduate 2027",
@@ -171,7 +179,8 @@
    "deadline_note": "Only the 2027 undergraduate notice is out; graduate notice usually follows in early year.",
    "url": "https://www.studyinkorea.go.kr/",
    "fit": "Strong AI and data science universities.",
-   "verified": false
+   "verified": false,
+   "id": "global-korea-scholarship-graduate-2027"
   },
   {
    "title": "Joint Japan/World Bank Graduate Scholarship",
@@ -190,7 +199,8 @@
    "deadline_note": "Window 1 opens 18 January 2027; Window 2 runs 29 March, 21 May 2027.",
    "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
    "fit": "For professionals already working on public health.",
-   "verified": true
+   "verified": true,
+   "id": "joint-japan-world-bank-graduate-scholarship"
   },
   {
    "title": "AIMS Master's in Mathematical Sciences",
@@ -208,7 +218,8 @@
    "deadline_note": "2027/28 intake not yet published; last deadline was 15 March",
    "url": "https://aims.edu.gh/application/masters-in-mathematical-sciences-application/",
    "fit": "Builds the modelling skills behind malaria work, and AIMS Ghana is in-country.",
-   "verified": false
+   "verified": false,
+   "id": "aims-master-s-in-mathematical-sciences"
   },
   {
    "title": "Australia Awards Africa (2028 intake)",
@@ -227,7 +238,8 @@
    "deadline_note": "2028 intake opens February 2027; dates to be announced",
    "url": "https://australiaawardsafrica.org/awards/apply/",
    "fit": "Depends on the 2028 priority areas.",
-   "verified": true
+   "verified": true,
+   "id": "australia-awards-africa-2028-intake"
   },
   {
    "title": "Fulbright Foreign Student Program (Ghana)",
@@ -246,7 +258,8 @@
    "deadline_note": "2027/28 dates not confirmed, check the US Embassy Ghana page.",
    "url": "https://foreign.fulbrightonline.org/",
    "fit": "US MPH or biostatistics programmes.",
-   "verified": false
+   "verified": false,
+   "id": "fulbright-foreign-student-program-ghana"
   },
   {
    "title": "Pan African University Scholarships",
@@ -264,7 +277,8 @@
    "deadline_note": "2027/28 call not yet seen; last call ran 15 Nov-15 Dec",
    "url": "https://au.int/en/announcements",
    "fit": "Fully funded African option if within the age limits.",
-   "verified": false
+   "verified": false,
+   "id": "pan-african-university-scholarships"
   },
   {
    "title": "Rhodes Scholarship (West Africa)",
@@ -283,7 +297,8 @@
    "deadline_note": "Closed for 2027 entry. Reopens in 2027 for 2028.",
    "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/",
    "fit": "Plan ahead for the next cycle.",
-   "verified": true
+   "verified": true,
+   "id": "rhodes-scholarship-west-africa"
   },
   {
    "title": "WHO Internship Programme",
@@ -302,7 +317,8 @@
    "deadline_note": "Rolling, each vacancy has its own deadline.",
    "url": "https://www.who.int/careers/internships",
    "fit": "Health-data internships at WHO AFRO or the Ghana office.",
-   "verified": true
+   "verified": true,
+   "id": "who-internship-programme"
   },
   {
    "title": "ALX Data Analytics",
@@ -320,7 +336,8 @@
    "deadline_note": "Start any time.",
    "url": "https://www.alxafrica.com/programme/data-analytics/",
    "fit": "SQL and Power BI credentials NGO roles ask for.",
-   "verified": true
+   "verified": true,
+   "id": "alx-data-analytics"
   },
   {
    "title": "Data Science Africa Summer School",
@@ -337,7 +354,8 @@
    "deadline_note": "2027 call expected early 2027.",
    "url": "https://datascienceafrica.org/dsa-summer-schools",
    "fit": "Pan-African school where health-data backgrounds stand out.",
-   "verified": true
+   "verified": true,
+   "id": "data-science-africa-summer-school"
   },
   {
    "title": "Deep Learning Indaba",
@@ -355,7 +373,8 @@
    "deadline_note": "2027 not yet announced (2026 aid closed in April).",
    "url": "https://deeplearningindaba.com/",
    "fit": "Africa's main machine learning gathering.",
-   "verified": true
+   "verified": true,
+   "id": "deep-learning-indaba"
   },
   {
    "title": "Outreachy Open-Source Internship",
@@ -374,7 +393,8 @@
    "deadline_note": "December 2026 round is closed. The May 2027 round is not yet announced, join their announcement list.",
    "url": "https://www.outreachy.org/",
    "fit": "Paid remote internship that builds a public code record.",
-   "verified": true
+   "verified": true,
+   "id": "outreachy-open-source-internship"
   },
   {
    "title": "ECA Innovation Café: African AI Innovations",
@@ -392,7 +412,8 @@
    "deadline_note": "Apply before the 2 November event.",
    "url": "https://igf.africa/ecainnovationcafe/",
    "fit": "Show a health-data or AI tool to policymakers in Accra.",
-   "verified": true
+   "verified": true,
+   "id": "eca-innovation-caf-african-ai-innovations"
   },
   {
    "title": "TEF Entrepreneurship Programme",
@@ -410,7 +431,8 @@
    "deadline_note": "Opens 1 January 2027, closes 1 March.",
    "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
    "fit": "Seed money to grow a data services business.",
-   "verified": true
+   "verified": true,
+   "id": "tef-entrepreneurship-programme"
   },
   {
    "title": "EPFL Master Excellence Fellowships",
@@ -428,7 +450,8 @@
    "deadline_note": "For autumn 2027 entry.",
    "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
    "fit": "Strong data and environmental programmes for climate-health work.",
-   "verified": true
+   "verified": true,
+   "id": "epfl-master-excellence-fellowships"
   },
   {
    "title": "KAUST MS/PhD Fellowship",
@@ -447,7 +470,8 @@
    "deadline_note": "Round 2 for Fall 2027 (dates marked tentative). Decisions 25 February 2027.",
    "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
    "fit": "KAUST's spatio-temporal statistics group suits climate-malaria modelling.",
-   "verified": true
+   "verified": true,
+   "id": "kaust-ms-phd-fellowship"
   },
   {
    "title": "France Excellence Eiffel 2027",
@@ -466,7 +490,8 @@
    "deadline_note": "Universities' internal deadlines are earlier, contact programmes now.",
    "url": "https://www.campusfrance.org/en/actu/call-for-france-excellence-eiffel-applications-2027",
    "fit": "French master's in public health, epidemiology or data science.",
-   "verified": true
+   "verified": true,
+   "id": "france-excellence-eiffel-2027"
   },
   {
    "title": "Erasmus Mundus: Data Engineering and AI (DEAI)",
@@ -485,7 +510,8 @@
    "deadline_note": "Scholarship round opened 20 October; closes 12:00 GMT.",
    "url": "https://deai.ulb.be/home/students/admission/",
    "fit": "Builds the engineering side of data work, useful for QuantAI-type tools.",
-   "verified": true
+   "verified": true,
+   "id": "erasmus-mundus-data-engineering-and-ai-deai"
   },
   {
    "title": "Erasmus Mundus: Infectious Diseases and One Health (IDOH)",
@@ -503,7 +529,8 @@
    "deadline_note": "Portal opens 1 December 2026.",
    "url": "https://www.infectious-diseases-one-health.eu/how-to-apply-1/",
    "fit": "Directly builds on malaria and infectious disease work.",
-   "verified": true
+   "verified": true,
+   "id": "erasmus-mundus-infectious-diseases-and-one-health-idoh"
   },
   {
    "title": "UNICEF Ghana National Intern: Child Rights Monitoring",
@@ -522,7 +549,8 @@
    "deadline_note": "Listed as open; no closing date shown, apply soon.",
    "url": "https://jobs.unicef.org/ci/en-us/job/585006/national-internship-child-rights-monitoring-crm-accraghana",
    "fit": "Paid UN data internship in Ghana.",
-   "verified": true
+   "verified": true,
+   "id": "unicef-ghana-national-intern-child-rights-monitoring"
   },
   {
    "title": "CMU-Africa Master's (IT, Engineering AI, ECE)",
@@ -542,7 +570,8 @@
    "deadline_note": "Early deadline 15 December 2026 (CMU-Africa pays test fees); final 15 January 2027. Submit the financial aid form after applying.",
    "url": "https://www.africa.engineering.cmu.edu/admissions/how-to-apply/index.html",
    "fit": "US-accredited CS/AI master's in Africa that builds on his Soma and QuantAI work.",
-   "verified": true
+   "verified": true,
+   "id": "cmu-africa-master-s-it-engineering-ai-ece"
   },
   {
    "title": "Imperial College President's PhD Scholarships 2027/28",
@@ -561,7 +590,8 @@
    "deadline_note": "Rounds close 2 Nov 2026, 11 Jan 2027 and 1 Mar 2027 (23:59 UK). Contact a supervisor first.",
    "url": "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/grants-scholarships/presidents-phd/",
    "fit": "Imperial's infectious disease modelling centre is a natural home for malaria-climate research.",
-   "verified": true
+   "verified": true,
+   "id": "imperial-college-president-s-phd-scholarships-2027-28"
   },
   {
    "title": "Obama Foundation Leaders: Africa",
@@ -579,7 +609,8 @@
    "deadline_note": "Applications open 9 November 2026; deadline to be announced.",
    "url": "https://www.obama.org/programs/leaders/africa",
    "fit": "Recognises his Sunshine Project NGO and public health work.",
-   "verified": true
+   "verified": true,
+   "id": "obama-foundation-leaders-africa"
   },
   {
    "title": "MBZUAI MSc / PhD in Artificial Intelligence (Fall 2027)",
@@ -599,7 +630,8 @@
    "deadline_note": "Closes 17:00 GST. PhD funding is central; MSc funding is via assistantship or merit review.",
    "url": "https://mbzuai.ac.ae/study/admission-process",
    "fit": "Funded route into ML research to build on QuantAI and modelling work.",
-   "verified": true
+   "verified": true,
+   "id": "mbzuai-msc-phd-in-artificial-intelligence-fall-2027"
   },
   {
    "title": "Erasmus Mundus GEM MSc: Geo-information Science and Earth Observation",
@@ -619,7 +651,8 @@
    "deadline_note": "Closes 23:59 CET. Results 31 March 2027; starts September 2027.",
    "url": "https://www.gem-msc.eu/apply-to-gem/",
    "fit": "Direct match for ArcGIS and climate-data malaria mapping.",
-   "verified": true
+   "verified": true,
+   "id": "erasmus-mundus-gem-msc-geo-information-science-and-earth-obs"
   },
   {
    "title": "Mastercard Foundation Scholars Program: UC Berkeley",
@@ -639,7 +672,8 @@
    "deadline_note": "Set by each master's programme; only first-round applicants considered",
    "url": "https://mcfscholarsprogram.berkeley.edu/graduate-application-process",
    "fit": "Epidemiology or Biostatistics MPH fits his malaria modelling directly.",
-   "verified": true
+   "verified": true,
+   "id": "mastercard-foundation-scholars-program-uc-berkeley"
   },
   {
    "title": "DHIS2 Online Academy fundamentals courses",
@@ -658,7 +692,8 @@
    "deadline_note": "Open enrolment at any time",
    "url": "https://dhis2.org/academy/schedule",
    "fit": "Formal DHIS2 certificates back up his DHIMS work on a CV",
-   "verified": true
+   "verified": true,
+   "id": "dhis2-online-academy-fundamentals-courses"
   },
   {
    "title": "DataKind volunteer data scientist",
@@ -677,7 +712,8 @@
    "deadline_note": "Rolling; project calls go out by newsletter",
    "url": "https://www.datakind.org/join-us/volunteer",
    "fit": "Python, R and dashboard skills fit real non-profit data projects",
-   "verified": true
+   "verified": true,
+   "id": "datakind-volunteer-data-scientist"
   },
   {
    "title": "Maastricht University NL-High Potential Scholarship",
@@ -697,7 +733,8 @@
    "deadline_note": "Apply for the master's via Studielink and submit full file by 10 Dec 2026; scholarship form closes 1 Feb 2027, 23:59 CET",
    "url": "https://www.maastrichtuniversity.nl/maastricht-university-nl-high-potential-scholarship",
    "fit": "Fully funded Global Health or Epidemiology MSc open to final-year students",
-   "verified": true
+   "verified": true,
+   "id": "maastricht-university-nl-high-potential-scholarship"
   },
   {
    "title": "HYGIEIA Erasmus Mundus Joint Master in Health and Wellbeing across the Lifespan",
@@ -717,7 +754,8 @@
    "deadline_note": "2027-2029 intake applications open 16 Nov 2026 and close 15 Feb 2027; 16 scholarships per intake",
    "url": "https://www.hygieiamaster.eu/admission/application-timings",
    "fit": "Public health Erasmus Mundus that accepts final-year applicants",
-   "verified": true
+   "verified": true,
+   "id": "hygieia-erasmus-mundus-joint-master-in-health-and-wellbeing"
   },
   {
    "title": "ECT+ One Health Erasmus Mundus Joint Master (Environmental Contamination and Toxicology)",
@@ -737,7 +775,8 @@
    "deadline_note": "Eligibility step closes 31 Jan; scholarship application by 15 Mar. Call opens 9 Nov 2026 for 2027-2029. Page does not print the year",
    "url": "https://www.ectplus.eu/application-enrolment/application/",
    "fit": "Environmental and One Health route open to final-year health graduates",
-   "verified": true
+   "verified": true,
+   "id": "ect-one-health-erasmus-mundus-joint-master-environmental-con"
   },
   {
    "title": "Government of Ireland International Education Scholarship (GOI-IES)",
@@ -757,7 +796,8 @@
    "deadline_note": "2027 call not yet published; 2026 call ran Jan-March",
    "url": "https://hea.ie/policy/internationalisation/goi-ies",
    "fit": "Fee waiver plus stipend for a one-year Irish MSc",
-   "verified": false
+   "verified": false,
+   "id": "government-of-ireland-international-education-scholarship-go"
   },
   {
    "title": "Erasmus Mundus MSc in Geospatial Technologies (GEOTECH)",
@@ -775,7 +815,8 @@
    "deadline_note": "18:00 CET; scholarship round open now",
    "url": "https://mastergeotech.uji.es/how-to-apply/dates-and-deadlines/",
    "fit": "Direct match for ArcGIS and spatial malaria-risk mapping",
-   "verified": true
+   "verified": true,
+   "id": "erasmus-mundus-msc-in-geospatial-technologies-geotech"
   },
   {
    "title": "ISTA Fully Funded PhD Programme (2027 intake)",
@@ -793,7 +834,8 @@
    "deadline_note": "15:00 CET; references due 12 Jan 2027",
    "url": "https://phd.ista.ac.at/phd-application-admission/",
    "fit": "Salaried data science PhD that admits Bachelor's holders",
-   "verified": true
+   "verified": true,
+   "id": "ista-fully-funded-phd-programme-2027-intake"
   },
   {
    "title": "CEGA Fellowship Program 2027/28 (UC Berkeley)",
@@ -812,7 +854,8 @@
    "deadline_note": "17 January 2027, 5 pm GMT. Info webinar 2 December 2026. Fall 2027 or Spring 2028 cohort.",
    "url": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
    "fit": "Practitioner track suits an applied health data analyst, needs a master's first.",
-   "verified": true
+   "verified": true,
+   "id": "cega-fellowship-program-2027-28-uc-berkeley"
   },
   {
    "title": "Erasmus Mundus EDISS: European Master in Data Science (2027 to 2029)",
@@ -831,7 +874,8 @@
    "deadline_note": "Scholarship round 16 Nov 2026 to 12 Jan 2027, 15:00 Helsinki time. Fee-waiver and self-funded rounds follow in Feb to Apr 2027.",
    "url": "https://www.master-ediss.eu/application-process/",
    "fit": "Funded data science master's that builds on his Python modelling and QuantAI work.",
-   "verified": true
+   "verified": true,
+   "id": "erasmus-mundus-ediss-european-master-in-data-science-2027-to"
   },
   {
    "title": "Mozilla Foundation Fellowship 2027/28",
@@ -850,7 +894,8 @@
    "deadline_note": "Letters of Intent close 17 Dec 2026, 11:59 pm Pacific. Fellowships start June 2027.",
    "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/",
    "fit": "QuantAI, a free open statistics tool for African researchers, fits the public-interest tech brief.",
-   "verified": true
+   "verified": true,
+   "id": "mozilla-foundation-fellowship-2027-28"
   },
   {
    "title": "Generation Ghana Data Analyst programme",
@@ -869,7 +914,8 @@
    "deadline_note": "Next cohorts marked 'coming soon'; register interest on the site.",
    "url": "https://ghana.generation.org/programs/data-analyst/",
    "fit": "Free certificate and employer links in Ghana to add to his data analyst CV.",
-   "verified": true
+   "verified": true,
+   "id": "generation-ghana-data-analyst-programme"
   },
   {
    "title": "Ghent University Doctoral Scholarships for Global South Candidates (2027 call)",
@@ -888,7 +934,8 @@
    "deadline_note": "General deadline 9 February 2027; exception requests before 15 January 2027. Results from 12 May 2027; start 1 October 2027.",
    "url": "https://www.ugent.be/en/research/funding/bof/dos",
    "fit": "Sandwich PhD for malaria and climate modelling if a Ghanaian institution co-funds.",
-   "verified": true
+   "verified": true,
+   "id": "ghent-university-doctoral-scholarships-for-global-south-cand"
   },
   {
    "title": "Last Mile Health: MERL Specialist (Accra)",
@@ -907,7 +954,8 @@
    "deadline_note": "Open on the official job board; applications reviewed on a rolling basis, so apply early.",
    "url": "https://lastmilehealth.applytojob.com/apply/jobs/details/K0DkQBfVz2",
    "fit": "Uses his public health data, DHIS2-style reporting and dashboard skills.",
-   "verified": true
+   "verified": true,
+   "id": "last-mile-health-merl-specialist-accra"
   },
   {
    "title": "Imperial College School of Public Health Master's Scholarships 2027/28",
@@ -926,7 +974,8 @@
    "deadline_note": "Scholarship deadline 30 April 2027, 23:59 UK time; outcomes in June 2027.",
    "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/school-of-public-health-masters-scholarships-20272028.php",
    "fit": "Online MPH lets him study while keeping his Ghana work; HDA-ML matches his data skills.",
-   "verified": true
+   "verified": true,
+   "id": "imperial-college-school-of-public-health-master-s-scholarshi"
   },
   {
    "title": "CAS-ANSO Scholarship 2027 (Master's and PhD in China)",
@@ -946,7 +995,8 @@
    "deadline_note": "Opened 17 November 2026. Applicants and referees must submit by 28 February 2027 (Beijing time).",
    "url": "https://www.anso.org.cn/Announcements/202611/t20261117_865081.html",
    "fit": "Fully funded science degree with a long window; check the age limit first.",
-   "verified": true
+   "verified": true,
+   "id": "cas-anso-scholarship-2027-master-s-and-phd-in-china"
   },
   {
    "title": "GiveDirectly: Operations Associate (Research), remote",
@@ -966,7 +1016,8 @@
    "deadline_note": "Rolling review from January 2027; apply early.",
    "url": "https://www.impactpool.org/jobs/1252268",
    "fit": "Remote research-operations role open to Ghana, using his project and data experience.",
-   "verified": true
+   "verified": true,
+   "id": "givedirectly-operations-associate-research-remote"
   },
   {
    "title": "Strathmore @iLabAfrica Research Scholarship (MSc Data Science and Analytics)",
@@ -986,7 +1037,8 @@
    "deadline_note": "Applications close 15 January 2027.",
    "url": "https://ilabafrica.strathmore.edu/research-scholarship/",
    "fit": "Funded data science MSc with paid research work; a public health degree may need a case for 'closely related'.",
-   "verified": true
+   "verified": true,
+   "id": "strathmore-ilabafrica-research-scholarship-msc-data-science"
   },
   {
    "title": "AMMnet: Applied Malaria Modeling Network",
@@ -1004,7 +1056,137 @@
    "deadline_note": "Ongoing. Seminars, hackathon materials and job and PhD alerts shared with members.",
    "url": "https://www.ammnet.org/activities/activities",
    "fit": "Direct fit for his malaria-climate modelling; good network for jobs and PhD leads.",
-   "verified": true
+   "verified": true,
+   "id": "ammnet-applied-malaria-modeling-network"
+  },
+  {
+   "title": "Mastercard Foundation Scholars Program — University of Cambridge 2027/2028",
+   "type": "scholarship",
+   "provider": "Mastercard Foundation & University of Cambridge",
+   "where": "University of Cambridge, UK",
+   "level": "Master's (one year)",
+   "fields": "Eligible one-year master's courses (most subjects; not MBA, MFin, MACC or MCL)",
+   "funding": "Fully funded: tuition, a maintenance allowance and support to settle and thrive at Cambridge",
+   "eligibility": [
+    "Citizen of an African country",
+    "Resident in an African country (limited exceptions)",
+    "Applying for an eligible full-time one-year master's at Cambridge",
+    "Usually a first-class undergraduate degree"
+   ],
+   "deadline": "2026-12-31",
+   "deadline_note": "Closes 31 December 2026. Apply for both your Cambridge course and the Scholars Program.",
+   "url": "https://www.mastercardfoundation.fund.cam.ac.uk/",
+   "fit": "Strong fit: African citizen, one-year master's, fully funded.",
+   "verified": true,
+   "added": "2026-12-17",
+   "id": "mastercard-foundation-scholars-program-university-of-cambrid"
+  },
+  {
+   "title": "Gates Cambridge Scholarship 2027/2028",
+   "type": "scholarship",
+   "provider": "Gates Cambridge Trust, University of Cambridge",
+   "where": "University of Cambridge, UK",
+   "level": "Master's, PhD",
+   "fields": "All subjects",
+   "funding": "Fully funded: full university fees, a maintenance allowance, airfare and more",
+   "eligibility": [
+    "Citizen of any country outside the UK (international round)",
+    "Applying for a full-time postgraduate course at Cambridge",
+    "Outstanding academic record and a capacity for leadership"
+   ],
+   "deadline": "2027-01-06",
+   "deadline_note": "Course-dependent: most courses closed 8 December 2026; the rest close 6 January 2027. Check your course in the Cambridge directory and apply through the same postgraduate application.",
+   "url": "https://www.gatescambridge.org/apply/",
+   "fit": "Ambitious fit for a strong master's or PhD applicant; apply via an eligible Cambridge course.",
+   "verified": true,
+   "added": "2026-12-17",
+   "id": "gates-cambridge-scholarship-2027-2028"
+  },
+  {
+   "title": "Queen Elizabeth Commonwealth Scholarships 2027/2028",
+   "type": "scholarship",
+   "provider": "Association of Commonwealth Universities (ACU)",
+   "where": "Low- and middle-income Commonwealth countries (e.g. KNUST Ghana, Makerere Uganda)",
+   "level": "Master's (two years)",
+   "fields": "Most disciplines",
+   "funding": "Fully funded: tuition, a living stipend, return flights, an arrival allowance and an optional research grant",
+   "eligibility": [
+    "Citizen of, or refugee in, a Commonwealth country",
+    "At least a 2:1 undergraduate degree or equivalent",
+    "Study a two-year master's in a Commonwealth country other than your own"
+   ],
+   "deadline": "2027-01-13",
+   "deadline_note": "Closes 13 January 2027, 15:00 UTC. One application; you may apply again for another host country.",
+   "url": "https://www.acu.ac.uk/get-involved/queen-elizabeth-commonwealth-scholarships/",
+   "fit": "Good for a Ghanaian who wants a fully funded master's elsewhere in Africa or the Commonwealth.",
+   "verified": true,
+   "added": "2026-12-17",
+   "id": "queen-elizabeth-commonwealth-scholarships-2027-2028"
+  },
+  {
+   "title": "Stipendium Hungaricum 2027/2028",
+   "type": "scholarship",
+   "provider": "Government of Hungary (Tempus Public Foundation)",
+   "where": "31 universities across Hungary",
+   "level": "Bachelor's, Master's, PhD",
+   "fields": "Most fields, including public health, data and computer science",
+   "funding": "Fully funded: tuition exemption, a monthly stipend, an accommodation contribution and medical insurance",
+   "eligibility": [
+    "Open to nationals of partner countries, Ghana included",
+    "Nomination by your country's Sending Partner authority",
+    "Meet the admission requirements of your chosen programme",
+    "No application fee"
+   ],
+   "deadline": "2027-01-15",
+   "deadline_note": "Closes 15 January 2027, 14:00 CET. Apply on the Tempus Public Foundation portal and submit to your Sending Partner by the same date.",
+   "url": "https://stipendiumhungaricum.hu/apply/",
+   "fit": "Strong fit: a Ghanaian graduate can apply for a funded Master's or PhD across most fields.",
+   "verified": true,
+   "added": "2026-12-17",
+   "id": "stipendium-hungaricum-2027-2028"
+  },
+  {
+   "title": "NL Scholarship (formerly Holland Scholarship) 2027/2028",
+   "type": "scholarship",
+   "provider": "Dutch Ministry of Education with Dutch universities (Nuffic)",
+   "where": "Participating universities in the Netherlands",
+   "level": "Bachelor's, Master's",
+   "fields": "Most fields",
+   "funding": "Partial: €5,000 in the first year only — a top-up, not full funding",
+   "eligibility": [
+    "National of a country outside the European Economic Area (EEA), Ghana included",
+    "Applying to a participating Dutch university",
+    "Meet each institution's own deadline and rules"
+   ],
+   "deadline": "2027-02-01",
+   "deadline_note": "Each university sets its own date; many close 1 February 2027, some 1 May. You must also apply for admission. Confirm on your university's page.",
+   "url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "fit": "A €5,000 top-up — pair it with an affordable Dutch master's.",
+   "verified": true,
+   "added": "2026-12-17",
+   "id": "nl-scholarship-formerly-holland-scholarship-2027-2028"
+  },
+  {
+   "title": "Clarendon Fund Scholarships, University of Oxford 2027/2028",
+   "type": "scholarship",
+   "provider": "University of Oxford (Clarendon Fund)",
+   "where": "University of Oxford, UK",
+   "level": "Master's, PhD",
+   "fields": "All subjects",
+   "funding": "Fully funded: full tuition and a generous annual living grant",
+   "eligibility": [
+    "Any nationality",
+    "Applying for a full-time graduate course at Oxford",
+    "Considered automatically — there is no separate scholarship form",
+    "Selected on academic excellence and potential"
+   ],
+   "deadline": null,
+   "deadline_note": "No separate application — you are considered when you apply to Oxford by your course's deadline. Most funding deadlines fall in December 2026 or January 2027; check your course page.",
+   "url": "https://www.ox.ac.uk/clarendon",
+   "fit": "For top master's or DPhil applicants; apply to Oxford by your course deadline.",
+   "verified": false,
+   "added": "2026-12-17",
+   "id": "clarendon-fund-scholarships-university-of-oxford-2027-2028"
   }
  ]
 }
