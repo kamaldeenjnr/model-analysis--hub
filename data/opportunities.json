@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "items": [
   {
    "title": "WAHO Master's and Doctoral Scholarships in Public Health",
@@ -397,25 +397,6 @@
    "id": "outreachy-open-source-internship"
   },
   {
-   "title": "ECA Innovation Café: African AI Innovations",
-   "type": "competition",
-   "provider": "UNECA, ITU, Research ICT Africa",
-   "where": "Accra (2 to 5 November 2026)",
-   "level": "Prototype or deployed",
-   "fields": "AI for health, agriculture, public services",
-   "funding": "Showcase to policymakers",
-   "eligibility": [
-    "African individuals, teams or start-ups",
-    "Working AI prototype or pilot"
-   ],
-   "deadline": null,
-   "deadline_note": "Apply before the 2 November event.",
-   "url": "https://igf.africa/ecainnovationcafe/",
-   "fit": "Show a health-data or AI tool to policymakers in Accra.",
-   "verified": true,
-   "id": "eca-innovation-caf-african-ai-innovations"
-  },
-  {
    "title": "TEF Entrepreneurship Programme",
    "type": "grant",
    "provider": "Tony Elumelu Foundation",
@@ -433,25 +414,6 @@
    "fit": "Seed money to grow a data services business.",
    "verified": true,
    "id": "tef-entrepreneurship-programme"
-  },
-  {
-   "title": "EPFL Master Excellence Fellowships",
-   "type": "scholarship",
-   "provider": "EPFL",
-   "where": "Switzerland",
-   "level": "Master's",
-   "fields": "Data Science, Computational Science, Environmental Sciences",
-   "funding": "CHF 10,000 per semester for up to 4 semesters (partial funding)",
-   "eligibility": [
-    "Excellent bachelor's record",
-    "Apply on the EPFL master's application"
-   ],
-   "deadline": "2026-12-15",
-   "deadline_note": "For autumn 2027 entry.",
-   "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
-   "fit": "Strong data and environmental programmes for climate-health work.",
-   "verified": true,
-   "id": "epfl-master-excellence-fellowships"
   },
   {
    "title": "KAUST MS/PhD Fellowship",
@@ -546,10 +508,10 @@
     "Data collection and analysis experience"
    ],
    "deadline": null,
-   "deadline_note": "Listed as open; no closing date shown, apply soon.",
+   "deadline_note": "The page shows no closing date and we could not confirm it is still open. Check before applying.",
    "url": "https://jobs.unicef.org/ci/en-us/job/585006/national-internship-child-rights-monitoring-crm-accraghana",
    "fit": "Paid UN data internship in Ghana.",
-   "verified": true,
+   "verified": false,
    "id": "unicef-ghana-national-intern-child-rights-monitoring"
   },
   {
@@ -567,7 +529,7 @@
     "No application fee"
    ],
    "deadline": "2027-01-15",
-   "deadline_note": "Early deadline 15 December 2026 (CMU-Africa pays test fees); final 15 January 2027. Submit the financial aid form after applying.",
+   "deadline_note": "Final deadline 15 January 2027; the early round closed on 15 December. Submit the financial aid form after applying.",
    "url": "https://www.africa.engineering.cmu.edu/admissions/how-to-apply/index.html",
    "fit": "US-accredited CS/AI master's in Africa that builds on his Soma and QuantAI work.",
    "verified": true,
@@ -592,46 +554,6 @@
    "fit": "Imperial's infectious disease modelling centre is a natural home for malaria-climate research.",
    "verified": true,
    "id": "imperial-college-president-s-phd-scholarships-2027-28"
-  },
-  {
-   "title": "Obama Foundation Leaders: Africa",
-   "type": "fellowship",
-   "provider": "Obama Foundation",
-   "where": "Africa (virtual and in person)",
-   "level": "Emerging leaders",
-   "fields": "Civic leadership, public health, social impact",
-   "funding": "Free leadership programme",
-   "eligibility": [
-    "Africa-based leader with a clear issue focus",
-    "Track record in public, civil society or private sector"
-   ],
-   "deadline": null,
-   "deadline_note": "Applications open 9 November 2026; deadline to be announced.",
-   "url": "https://www.obama.org/programs/leaders/africa",
-   "fit": "Recognises his Sunshine Project NGO and public health work.",
-   "verified": true,
-   "id": "obama-foundation-leaders-africa"
-  },
-  {
-   "title": "MBZUAI MSc / PhD in Artificial Intelligence (Fall 2027)",
-   "type": "scholarship",
-   "provider": "Mohamed bin Zayed University of Artificial Intelligence",
-   "where": "Abu Dhabi, UAE",
-   "level": "Master's & PhD",
-   "fields": "Machine learning, AI",
-   "funding": "Free tuition, monthly stipend, flight, insurance and visa for funded students",
-   "eligibility": [
-    "STEM bachelor's (CS, engineering, maths or related)",
-    "CGPA about 3.0+ out of 4",
-    "English test, statement of purpose, 2 to 3 referees",
-    "Online screening exam"
-   ],
-   "deadline": "2026-12-15",
-   "deadline_note": "Closes 17:00 GST. PhD funding is central; MSc funding is via assistantship or merit review.",
-   "url": "https://mbzuai.ac.ae/study/admission-process",
-   "fit": "Funded route into ML research to build on QuantAI and modelling work.",
-   "verified": true,
-   "id": "mbzuai-msc-phd-in-artificial-intelligence-fall-2027"
   },
   {
    "title": "Erasmus Mundus GEM MSc: Geo-information Science and Earth Observation",
@@ -730,7 +652,7 @@
     "Global Health asks non-EEA degree holders for a GRE General score"
    ],
    "deadline": "2027-02-01",
-   "deadline_note": "Apply for the master's via Studielink and submit full file by 10 Dec 2026; scholarship form closes 1 Feb 2027, 23:59 CET",
+   "deadline_note": "Only if you submitted your full master's file by 10 December 2026. The scholarship form closes 1 February 2027, 23:59 CET.",
    "url": "https://www.maastrichtuniversity.nl/maastricht-university-nl-high-potential-scholarship",
    "fit": "Fully funded Global Health or Epidemiology MSc open to final-year students",
    "verified": true,
@@ -793,7 +715,7 @@
     "Final-year status not stated on page"
    ],
    "deadline": null,
-   "deadline_note": "2027 call not yet published; 2026 call ran Jan-March",
+   "deadline_note": "2027 call not yet published (checked 21 December 2026); details will appear on this page. The 2026 call ran January to March.",
    "url": "https://hea.ie/policy/internationalisation/goi-ies",
    "fit": "Fee waiver plus stipend for a one-year Irish MSc",
    "verified": false,
@@ -876,26 +798,6 @@
    "fit": "Funded data science master's that builds on his Python modelling and QuantAI work.",
    "verified": true,
    "id": "erasmus-mundus-ediss-european-master-in-data-science-2027-to"
-  },
-  {
-   "title": "Mozilla Foundation Fellowship 2027/28",
-   "type": "fellowship",
-   "provider": "Mozilla Foundation",
-   "where": "Global (embedded or independent track)",
-   "level": "Early-career to established practitioners",
-   "fields": "Trustworthy technology, AI, data, public-interest tech",
-   "funding": "Up to USD 125,000 over 12 months",
-   "eligibility": [
-    "People who have shipped work but are not yet widely known, or recognised leaders",
-    "Letter of Intent first",
-    "10 fellowships"
-   ],
-   "deadline": "2026-12-17",
-   "deadline_note": "Letters of Intent close 17 Dec 2026, 11:59 pm Pacific. Fellowships start June 2027.",
-   "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/",
-   "fit": "QuantAI, a free open statistics tool for African researchers, fits the public-interest tech brief.",
-   "verified": true,
-   "id": "mozilla-foundation-fellowship-2027-28"
   },
   {
    "title": "Generation Ghana Data Analyst programme",
@@ -1181,12 +1083,124 @@
     "Selected on academic excellence and potential"
    ],
    "deadline": null,
-   "deadline_note": "No separate application: you are considered when you apply to Oxford by your course's deadline. Most funding deadlines fall in December 2026 or January 2027; check your course page.",
-   "url": "https://www.ox.ac.uk/clarendon",
+   "deadline_note": "No separate application. Apply to Oxford by your course's December or January deadline; the exact date is on each course page. Most offers go out by the end of April.",
+   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
    "fit": "For top master's or DPhil applicants; apply to Oxford by your course deadline.",
-   "verified": false,
+   "verified": true,
    "added": "2026-12-17",
    "id": "clarendon-fund-scholarships-university-of-oxford-2027-2028"
+  },
+  {
+   "title": "Stanford King Center Predoctoral Research Fellows 2027",
+   "type": "fellowship",
+   "provider": "Stanford King Center on Global Development",
+   "where": "Stanford, USA (2 years, full time)",
+   "level": "Bachelor's or master's holders",
+   "fields": "Global development, health, economics, data analysis",
+   "funding": "US$62,990 a year (2026-27 rate), health insurance, one class per quarter, up to US$1,500 travel",
+   "eligibility": [
+    "Undergraduate degree completed by June 2027",
+    "All disciplines; not enrolled in or holding a doctorate",
+    "Data exercise in Stata, R or another language",
+    "At least two recommendation letters",
+    "J-1 visa supported"
+   ],
+   "deadline": "2027-01-04",
+   "deadline_note": "Closes Monday 4 January 2027, 11:59 pm. No application fee. Letters are typically due one week later.",
+   "url": "https://kingcenter.stanford.edu/opportunities/prospective-predoctoral-research-fellows",
+   "fit": "Paid research training for a bachelor's graduate with R, Stata or Python skills, and a strong step towards a PhD.",
+   "verified": true,
+   "added": "2026-12-21",
+   "id": "stanford-king-center-predoctoral-research-fellows-2027"
+  },
+  {
+   "title": "Innovations for Poverty Action: Data Scientist I",
+   "type": "job",
+   "provider": "Innovations for Poverty Action (IPA)",
+   "where": "Ghana, Kenya, Côte d'Ivoire, Nigeria or Uganda (hybrid)",
+   "level": "Bachelor's plus 2 years' experience",
+   "fields": "Data science, survey data, geospatial analysis",
+   "funding": "Salaried post; pay not listed",
+   "eligibility": [
+    "Bachelor's degree in a relevant quantitative field",
+    "At least two years of relevant experience",
+    "Python, Stata (or R) and SurveyCTO",
+    "Git workflows, regression, sampling and geospatial analysis",
+    "Existing work authorisation in the country strongly preferred"
+   ],
+   "deadline": "2027-01-07",
+   "deadline_note": "Closes 7 January 2027. IPA never charges recruitment fees.",
+   "url": "https://poverty-action.org/data-scientist-i",
+   "fit": "Matches Python, Stata, R and mapping skills, and can be based in Ghana.",
+   "verified": true,
+   "added": "2026-12-21",
+   "id": "innovations-for-poverty-action-data-scientist-i"
+  },
+  {
+   "title": "Ghana AI Innovation Challenge 2027",
+   "type": "competition",
+   "provider": "Ghana AI Summit & Awards",
+   "where": "Ghana (final at the summit, 27 to 28 April 2027)",
+   "level": "Individuals or teams of up to five",
+   "fields": "AI for health, agriculture, finance, education, public services",
+   "funding": "GH₵25,000, GH₵15,000 and GH₵10,000 for the top three",
+   "eligibility": [
+    "Use at least one Ghanaian dataset as a main source",
+    "Technical abstract of 1 to 2 pages",
+    "Share code in a repository such as GitHub",
+    "Disclose all data sources"
+   ],
+   "deadline": "2027-03-29",
+   "deadline_note": "Closes 29 March 2027. Shortlist announced 14 April 2027.",
+   "url": "https://ghanaaisummit.com/research",
+   "fit": "A health model built on Ghanaian data fits the healthcare category.",
+   "verified": true,
+   "added": "2026-12-21",
+   "id": "ghana-ai-innovation-challenge-2027"
+  },
+  {
+   "title": "Master Mind Scholarship: Statistics and Data Science, Hasselt University 2027/2028",
+   "type": "scholarship",
+   "provider": "Flemish Government with Hasselt University",
+   "where": "Hasselt, Belgium",
+   "level": "Master's",
+   "fields": "Statistics, data science",
+   "funding": "Partial: €5,375 or €10,750 a year and reduced tuition; you still pay the EEA-rate fee",
+   "eligibility": [
+    "All nationalities except Russian",
+    "GPA of 3.5 out of 4.0 or equivalent",
+    "IELTS 7.0, TOEFL 94 or CEFR C1 for most programmes",
+    "Previous degree from outside Flanders"
+   ],
+   "deadline": null,
+   "deadline_note": "Hasselt's 2027/2028 call opens in January 2027; closing date to be announced. Apply through the university.",
+   "url": "https://www.uhasselt.be/en/international/exchange-students/scholarships-incoming-students",
+   "fit": "A statistics and data science master's for graduates with strong grades.",
+   "verified": true,
+   "added": "2026-12-21",
+   "id": "master-mind-scholarship-statistics-and-data-science-hasselt"
+  },
+  {
+   "title": "EPIC Predoctoral Fellowship, University of Chicago",
+   "type": "fellowship",
+   "provider": "Energy Policy Institute at the University of Chicago (EPIC)",
+   "where": "Chicago, USA",
+   "level": "Bachelor's or master's holders",
+   "fields": "Energy, environment, climate, data analysis",
+   "funding": "Salary and employee benefits; amount not listed",
+   "eligibility": [
+    "Degree completed by June of the application year",
+    "Strong quantitative and programming skills",
+    "Research experience in Stata, R, Python or Matlab strongly preferred",
+    "Visa sponsorship offered"
+   ],
+   "deadline": null,
+   "deadline_note": "The winter round usually closes at the beginning of March; the 2027 date is not yet confirmed.",
+   "url": "https://epic.uchicago.edu/about/jobs-fellowships/predoctoral-fellowship-program/about/",
+   "fit": "Paid research training for people who analyse climate and environmental data.",
+   "verified": true,
+   "added": "2026-12-21",
+   "id": "epic-predoctoral-fellowship-university-of-chicago"
   }
  ]
 }
