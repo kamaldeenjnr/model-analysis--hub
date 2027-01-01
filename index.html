@@ -35,29 +35,21 @@
 <link rel="preload" href="assets/fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 <style id="ny-style">
-/* Welcome to 2027 banner + celebration (self-contained, seasonal) */
-.ny-banner{position:relative;overflow:hidden;background:linear-gradient(135deg,#0A1B33 0%,#0C203B 55%,#132B4D 100%);color:#fff;isolation:isolate;border-bottom:1px solid rgba(240,182,76,.25)}
-.ny-banner[hidden]{display:none!important}
-.ny-banner .btn[hidden]{display:none!important}
-.ny-banner .ny-spark{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-.ny-in{position:relative;z-index:1;display:grid;grid-template-columns:1.5fr auto;gap:clamp(1.5rem,5vw,3.5rem);align-items:center;padding:clamp(1.8rem,4.5vw,3rem) 0}
-.ny-eyebrow{display:flex;align-items:center;gap:.55rem;font:600 .78rem/1 var(--f-mono,monospace);letter-spacing:.16em;text-transform:uppercase;color:#F0B64B;margin:0 0 .9rem}
-.ny-dot{width:9px;height:9px;border-radius:50%;background:#F0B64B;box-shadow:0 0 0 0 rgba(240,182,76,.6);animation:nyPulse 2.2s infinite}
-@keyframes nyPulse{0%{box-shadow:0 0 0 0 rgba(240,182,76,.6)}70%{box-shadow:0 0 0 11px rgba(240,182,76,0)}100%{box-shadow:0 0 0 0 rgba(240,182,76,0)}}
-.ny-title{font:800 clamp(2.1rem,5.5vw,3.6rem)/1.02 var(--f-display);letter-spacing:-.02em;margin:0 0 .7rem}
-.ny-title span{color:#F0B64B}
-.ny-sub{color:#C9D1DC;max-width:52ch;margin:0 0 1.4rem;font-size:1rem;line-height:1.6}
-.ny-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+/* 2027 celebration: floating badge + fireworks (self-contained, seasonal) */
+.ny-fab-wrap{position:fixed;left:18px;bottom:18px;z-index:95}
+.ny-fab-wrap[hidden]{display:none!important}
+.ny-fab{position:relative;display:inline-flex;align-items:center;gap:.5rem;padding:.62rem 1rem;border:0;cursor:pointer;border-radius:999px;color:#0C203B;font:800 .92rem/1 var(--f-display);background:linear-gradient(135deg,#F0B64B,#F5C468);box-shadow:0 12px 28px -8px rgba(240,182,76,.75),0 2px 6px rgba(0,0,0,.2);animation:nyFloat 3.4s ease-in-out infinite}
+.ny-fab:hover{filter:brightness(1.05)}
+.ny-fab .icon{width:18px;height:18px;color:#0C203B}
+.ny-fab::before{content:"";position:absolute;inset:-5px;border-radius:999px;background:radial-gradient(circle,rgba(240,182,76,.55),transparent 70%);z-index:-1;animation:nyHalo 3.4s ease-in-out infinite}
+.ny-x{position:absolute;top:-8px;right:-8px;width:22px;height:22px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;background:#0C203B;color:#fff;font-size:1rem;line-height:1;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.ny-x:hover{background:#132B4D}
+@keyframes nyFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes nyHalo{0%,100%{opacity:.5;transform:scale(1)}50%{opacity:.95;transform:scale(1.14)}}
 .btn-gold{background:#F0B64B;color:#0C203B;border:1px solid #F0B64B;font-weight:700}
 .btn-gold:hover{background:#f5c468;border-color:#f5c468}
 .btn-line-light{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
 .btn-line-light:hover{border-color:#fff;background:rgba(255,255,255,.08)}
-.ny-photo-wrap{position:relative;justify-self:end}
-.ny-photo-wrap img{width:clamp(120px,18vw,160px);height:clamp(120px,18vw,160px);border-radius:50%;object-fit:cover;padding:5px;background:linear-gradient(135deg,#F0B64B,#C4412B);box-shadow:0 16px 44px -14px rgba(0,0,0,.55);display:block;animation:nyGlow 3s ease-in-out infinite}
-.ny-badge{position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);background:#F0B64B;color:#0C203B;font:800 .92rem/1 var(--f-display);letter-spacing:.02em;padding:.4rem .8rem;border-radius:999px;box-shadow:0 8px 18px -6px rgba(0,0,0,.5);white-space:nowrap}
-.ny-close{position:absolute;top:.8rem;right:1rem;z-index:2;background:rgba(255,255,255,.1);border:0;color:#fff;width:34px;height:34px;border-radius:50%;font-size:1.4rem;line-height:1;cursor:pointer}
-.ny-close:hover{background:rgba(255,255,255,.2)}
-@media(max-width:760px){.ny-in{grid-template-columns:1fr;text-align:left}.ny-photo-wrap{justify-self:start;order:-1;margin-bottom:.4rem}}
 .ny-overlay{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:1.5rem;background:radial-gradient(120% 120% at 50% 0%,rgba(12,32,59,.93),rgba(5,11,22,.97))}
 .ny-overlay[hidden]{display:none!important}
 .ny-fx{position:absolute;inset:0;width:100%;height:100%;z-index:0}
@@ -71,7 +63,7 @@
 .ny-msg{color:#C9D1DC;line-height:1.65;margin:0 auto 1.6rem;max-width:40ch}
 .ny-msg b{color:#fff}
 .ny-card-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
-@media(prefers-reduced-motion:reduce){.ny-dot,.ny-photo-wrap img,.ny-card .ny-photo{animation:none}}
+@media(prefers-reduced-motion:reduce){.ny-fab,.ny-fab::before,.ny-card .ny-photo{animation:none}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://modelanalysishub.com/#website", "url": "https://modelanalysishub.com/", "name": "Model Analysis Hub", "alternateName": "modelanalysishub.com", "publisher": {"@id": "https://modelanalysishub.com/#org"}, "inLanguage": "en"}, {"@type": "Organization", "@id": "https://modelanalysishub.com/#org", "name": "Model Analysis Hub", "foundingDate": "2025", "url": "https://modelanalysishub.com/", "logo": "https://modelanalysishub.com/assets/img/favicon-512.png", "founder": {"@id": "https://modelanalysishub.com/#amadu-kamal"}, "email": "amadukamal8@gmail.com", "areaServed": "Worldwide", "address": {"@type": "PostalAddress", "addressCountry": "GH"}, "sameAs": ["https://github.com/kamaldeenjnr", "https://www.linkedin.com/in/amadu-kamal-65ab5326a"], "description": "Data analytics and software studio founded by Amadu Kamal: statistical and geospatial models, dashboards and web platforms."}, {"@type": "Person", "@id": "https://modelanalysishub.com/#amadu-kamal", "name": "Amadu Kamal", "alternateName": ["Amadu Kamal Jnr", "Kamal Amadu", "kamaldeenjnr"], "jobTitle": "Data Analyst and Software Engineer", "description": "Amadu Kamal is a Ghanaian data analyst and software engineer with a Bachelor of Public Health (Health Information) from the University of Health and Allied Sciences, and the founder of Model Analysis Hub. He builds statistical and geospatial models, dashboards and web platforms, and created QuantAI.", "image": "https://modelanalysishub.com/assets/img/amadu-kamal.jpg", "url": "https://modelanalysishub.com/founder", "email": "mailto:amadukamal8@gmail.com", "telephone": "+233595586430", "nationality": {"@type": "Country", "name": "Ghana"}, "homeLocation": {"@type": "Country", "name": "Ghana"}, "worksFor": {"@id": "https://modelanalysishub.com/#org"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Health and Allied Sciences", "url": "https://www.uhas.edu.gh/"}, "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "educationalLevel": "Bachelor's degree", "name": "Bachelor of Public Health (Health Information)", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "University of Health and Allied Sciences", "url": "https://www.uhas.edu.gh/"}, "dateCreated": "2026"}, "memberOf": {"@type": "OrganizationRole", "roleName": "Head of Technology and Digital Innovation", "memberOf": {"@type": "NGO", "@id": "https://www.thesunshineproject.foundation/#org", "name": "The Sunshine Project", "url": "https://www.thesunshineproject.foundation/"}}, "knowsAbout": ["Public health", "Health information systems", "DHIS2", "Stata", "Website design", "Web development", "Data analysis", "Statistical modelling", "Predictive modelling", "Geospatial analysis", "Malaria risk mapping", "Python", "R", "ArcGIS", "JavaScript", "React", "SQL", "Dashboards", "Web development"], "sameAs": ["https://www.linkedin.com/in/amadu-kamal-65ab5326a", "https://github.com/kamaldeenjnr"]}, {"@type": "WebPage", "@id": "https://modelanalysishub.com/#webpage", "url": "https://modelanalysishub.com/", "name": "Model Analysis Hub", "isPartOf": {"@id": "https://modelanalysishub.com/#website"}, "about": {"@id": "https://modelanalysishub.com/#amadu-kamal"}, "primaryImageOfPage": "https://modelanalysishub.com/assets/img/amadu-kamal.jpg"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Model Analysis Hub","url":"https://modelanalysishub.com/","image":"https://modelanalysishub.com/assets/img/og-amadu-kamal.jpg","founder":{"@id":"https://modelanalysishub.com/#amadu-kamal"},"parentOrganization":{"@id":"https://modelanalysishub.com/#org"},"areaServed":{"@type":"Place","name":"Worldwide"},"availableLanguage":["English"],"knowsLanguage":["English","Twi","Hausa"],"serviceType":["Data analysis","Statistical and predictive modelling","Geospatial analysis","Web and dashboard development"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Statistical & predictive models","description":"Forecasts and risk models built on sound statistics and validated against real outcomes.","areaServed":"Worldwide"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Geospatial analysis","description":"Maps that show where a problem is concentrated so resources reach the places that need them most.","areaServed":"Worldwide"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Websites & dashboards","description":"Websites, dashboards and web apps that put the numbers in front of the people who use them.","areaServed":"Worldwide"}}]}}</script>
@@ -93,26 +85,6 @@
   </div>
 </header>
 <main id="main">
-
-<section class="ny-banner" id="nyBanner" aria-label="Happy New Year 2027" hidden>
-  <canvas class="ny-spark" id="nySpark" aria-hidden="true"></canvas>
-  <button class="ny-close" id="nyClose" type="button" aria-label="Dismiss this banner">&times;</button>
-  <div class="wrap ny-in">
-    <div class="ny-copy">
-      <p class="ny-eyebrow"><span class="ny-dot"></span> Model Analysis Hub &middot; Happy New Year</p>
-      <h2 class="ny-title">Welcome to <span>2027</span></h2>
-      <p class="ny-sub">Thank you for an incredible 2026. Here is to bolder models, sharper maps and brighter ideas. Wishing you a bright, healthy and productive year ahead from all of us at Model Analysis Hub.</p>
-      <div class="ny-actions">
-        <button class="btn btn-gold" id="nyReplay" type="button"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> See the fireworks</button>
-        <a class="btn btn-line-light" href="/projects">Explore the work <svg class="icon go" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-      </div>
-    </div>
-    <div class="ny-photo-wrap">
-      <img src="/assets/img/amadu-kamal.jpg" alt="Amadu Kamal" width="160" height="160">
-      <span class="ny-badge">Happy 2027</span>
-    </div>
-  </div>
-</section>
 
 <section class="hero">
   <div class="wrap hero-grid">
@@ -357,6 +329,10 @@
     <div class="foot-bottom"><span>&copy; 2025 - <span data-year>2026</span> Model Analysis Hub · Amadu Kamal</span><span>Made in Ghana</span></div>
   </div>
 </footer>
+<div class="ny-fab-wrap" id="nyFabWrap" hidden>
+  <button class="ny-fab" id="nyFab" type="button" aria-label="Celebrate 2027 with fireworks"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg><span>Happy 2027</span></button>
+  <button class="ny-x" id="nyFabX" type="button" aria-label="Hide the 2027 badge">&times;</button>
+</div>
 <div class="ny-overlay" id="nyOverlay" hidden>
   <canvas class="ny-fx" id="nyFx" aria-hidden="true"></canvas>
   <div class="ny-card" role="dialog" aria-modal="true" aria-label="Happy New Year 2027">
@@ -372,31 +348,15 @@
 </div>
 <script id="ny-script">
 (function(){
-  var banner=document.getElementById('nyBanner'); if(!banner) return;
-  var END=new Date(2027,1,1,0,0,0).getTime();   // welcome banner retires 1 Feb 2027 (31 days)
+  var wrap=document.getElementById('nyFabWrap'); if(!wrap) return;
+  var END=new Date(2027,1,1,0,0,0).getTime();   // retires 1 Feb 2027 (31 days)
   if(Date.now()>=END) return;
-  try{ if(localStorage.getItem('ny2027-dismissed')==='1') return; }catch(e){}
+  function ls(k,v){try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v);}catch(e){}}
+  if(ls('ny2027-hide')==='1') return;
   var $=function(id){return document.getElementById(id);};
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  banner.hidden=false;
+  wrap.hidden=false;
 
-  /* banner sparkles */
-  var sc=$('nySpark'),sx=sc.getContext('2d'),stars=[];
-  function sizeSpark(){sc.width=banner.offsetWidth;sc.height=banner.offsetHeight;stars=[];
-    var n=Math.min(70,Math.round(sc.width/18));
-    for(var i=0;i<n;i++)stars.push({x:Math.random()*sc.width,y:Math.random()*sc.height,r:Math.random()*1.6+.3,p:Math.random()*6.28,s:Math.random()*.03+.008});}
-  function drawSpark(){sx.clearRect(0,0,sc.width,sc.height);
-    for(var i=0;i<stars.length;i++){var st=stars[i];st.p+=st.s;sx.globalAlpha=.25+Math.abs(Math.sin(st.p))*.7;
-      sx.fillStyle=i%5===0?'#F0B64B':'#fff';sx.beginPath();sx.arc(st.x,st.y,st.r,0,7);sx.fill();}
-    sx.globalAlpha=1;if(!reduce)requestAnimationFrame(drawSpark);}
-  sizeSpark();drawSpark();addEventListener('resize',sizeSpark);
-
-  /* buttons */
-  $('nyReplay').addEventListener('click',function(){celebrate();});
-  $('nyClose').addEventListener('click',function(){banner.hidden=true;try{localStorage.setItem('ny2027-dismissed','1');}catch(e){}});
-  $('nyCloseOv').addEventListener('click',closeOv);
-
-  /* fireworks + confetti overlay */
   var fx=$('nyFx'),fc,parts=[],raf,running=false,t0;
   var COLORS=['#F0B64B','#C4412B','#ffffff','#4E9BE0','#3DBB7A','#F5C468'];
   function sizeFx(){fx.width=innerWidth;fx.height=innerHeight;}
@@ -418,8 +378,13 @@
   function celebrate(){var ov=$('nyOverlay');ov.hidden=false;document.body.style.overflow='hidden';
     fc=fx.getContext('2d');sizeFx();parts=[];running=true;t0=Date.now();
     if(reduce)return; for(var i=0;i<5;i++)burst(fx.width*(.2+Math.random()*.6),fx.height*(.2+Math.random()*.3));loop();}
+
+  $('nyFab').addEventListener('click',celebrate);
+  $('nyFabX').addEventListener('click',function(){wrap.hidden=true;ls('ny2027-hide','1');});
+  $('nyCloseOv').addEventListener('click',closeOv);
   addEventListener('resize',function(){if(running)sizeFx();});
-  if(location.hash==='#fireworks')celebrate();  /* replay the celebration anytime */
+  if(location.hash==='#fireworks')celebrate();
+  if(ls('ny2027-seen')!=='1'){ls('ny2027-seen','1');setTimeout(celebrate,800);}  /* auto-celebrate once */
 })();
 </script>
 <script src="assets/js/site.js" defer></script>
